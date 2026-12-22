@@ -4,380 +4,184 @@
 <meta name="description" content="Para maestros y técnicos en Chile: cuéntale el trabajo a Chaz por WhatsApp y te devuelve la cotización en PDF con tu nombre, tu RUT y el neto, IVA y total bien calculados. 5 cotizaciones gratis.">
 <meta property="og:title" content="Chaz · Manda un audio y recibe la cotización en PDF">
 <meta property="og:description" content="Cotizaciones en PDF desde WhatsApp, en un minuto. 5 gratis, sin tarjeta y sin instalar nada.">
-<meta property="og:url" content="https://chaz.cl"><meta name="theme-color" content="#FFD23F">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:url" content="https://chaz.cl"><meta property="og:type" content="website"><meta property="og:image" content="https://chaz.cl/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#FFCB2E">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
-:root{--y:#FFD23F;--n:#1B2A4A;--g:#25D366;--k:#111;--cream:#FFF8E7;--pink:#FF8FA3;--sky:#8FD3FF;--b:3px solid var(--k);--sh:6px 6px 0 var(--k);--r:14px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;color:var(--k);background:var(--cream);line-height:1.55;font-size:17px;padding-bottom:88px}
-a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.dots{background-image:radial-gradient(rgba(27,42,74,.16) 1.3px,transparent 1.5px);background-size:14px 14px}
-h1,h2,.comic{font-family:Bangers,Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.03em;line-height:.98;margin:0}
-h1{font-size:clamp(3rem,9vw,5.2rem)}h2{font-size:clamp(2.3rem,7vw,3.8rem);margin-bottom:.35em}
-h3{font-weight:900;font-size:1.12rem;margin:0 0 .25em}
-p{margin:0 0 1em}
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;background:var(--g);color:var(--k);font-weight:900;font-size:1.08rem;padding:.85em 1.3em;border:var(--b);border-radius:var(--r);box-shadow:var(--sh);text-decoration:none;transition:transform .12s,box-shadow .12s;min-height:52px}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--k)}.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--k)}
-.btn svg{width:24px;height:24px;flex:none}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--n);outline-offset:3px}
-.link{font-weight:900;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:var(--y)}
-.link:hover{text-decoration-color:var(--g)}
-/* header */
-header.top{border-bottom:var(--b);background:var(--y)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
-.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:Bangers,Impact,sans-serif;font-size:2rem;letter-spacing:.04em}
-.logo svg{width:44px;height:44px}
-.top nav a{font-weight:900;text-decoration:none;padding:.45em .8em;border:var(--b);border-radius:10px;background:#fff;box-shadow:3px 3px 0 var(--k);display:inline-block;min-height:44px;line-height:1.6}
-.top nav a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--k)}
+:root{--y:#FFCB2E;--ink:#111B2E;--navy:#13213D;--red:#E2231A;--wa:#1FA855;--mut:#566074;--line:#DDE2E8;--soft:#F1F4F6;--blue:#1F4E79}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:450 18px/1.55 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-underline-offset:.2em}img{display:block;max-width:100%;height:auto}p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-stretch:112%;font-weight:800;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(2.75rem,6.1vw,5rem)}h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}h3{font-size:1.5rem;font-stretch:106%;font-weight:750;letter-spacing:-.015em;line-height:1.15}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:58px;padding:0 28px;border-radius:14px;background:var(--ink);color:#fff;font-weight:700;font-size:1.08rem;text-decoration:none;transition:background-color .15s,transform .15s}
+.btn:hover{background:#26365A}.btn:active{transform:scale(.98)}.btn svg{width:24px;height:24px;flex:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:#fff;padding:10px 14px;z-index:9}
+
 /* hero */
-.hero{background:var(--y);border-bottom:var(--b);overflow:hidden}
-.hero .wrap{display:grid;gap:34px;align-items:center;padding-top:34px;padding-bottom:56px}
-.tag{display:inline-block;background:#fff;border:var(--b);border-radius:99px;padding:.3em .9em;font-weight:900;font-size:.9rem;box-shadow:3px 3px 0 var(--k)}
-.hero h1{margin:.3em 0 .25em}.hero h1 .hl{color:#fff;-webkit-text-stroke:3px var(--k);paint-order:stroke fill;text-shadow:5px 5px 0 var(--k)}
-.hero .lead{font-size:1.15rem;max-width:34em;font-weight:700}
-.micro{font-size:.95rem;margin-top:1em;font-weight:800}.micro span{white-space:nowrap}
-.alt{font-size:.92rem;margin-top:.5em}
-.stage{position:relative;max-width:380px;margin:0 auto;width:100%;padding-top:176px}
-/* phone */
-.phone{background:#E8DFD3;border:var(--b);border-radius:26px;box-shadow:10px 10px 0 var(--k);overflow:hidden}
-.bar{display:flex;align-items:center;gap:10px;background:var(--n);color:#fff;padding:12px 14px;font-weight:800;border-bottom:var(--b)}
-.bar svg{width:34px;height:34px;flex:none}.bar small{display:block;font-weight:600;opacity:.8;font-size:.75rem}
-.chat{padding:12px}
-.msg{max-width:88%;padding:8px 10px;border:2px solid var(--k);border-radius:12px;margin:8px 0;font-size:.86rem;line-height:1.38;font-weight:700;background:#fff}
-.me{background:#D9FDD3;margin-left:auto;border-top-right-radius:3px}.bot{border-top-left-radius:3px}
-.audio{display:flex;align-items:center;gap:8px}.play{width:0;height:0;border-left:11px solid var(--k);border-top:7px solid transparent;border-bottom:7px solid transparent}
-.wave{flex:1;height:18px;background:repeating-linear-gradient(90deg,var(--k) 0 3px,transparent 3px 6px);opacity:.55;border-radius:3px}
-.msg table{width:100%;border-collapse:collapse;font-size:.8rem;margin:4px 0}.msg td{padding:1px 0}.msg td:last-child{text-align:right;white-space:nowrap}
-.msg .tot td{font-weight:900;border-top:2px solid var(--k);padding-top:3px}
-.pdf{display:flex;align-items:center;gap:10px}.pdf b{display:grid;place-items:center;width:34px;height:42px;background:#E5484D;color:#fff;border:2px solid var(--k);border-radius:5px;font-size:.7rem}
-.pdf small{display:block;font-weight:600;opacity:.7}
-/* entrance */
-.pop{animation:pop .55s cubic-bezier(.2,1.4,.4,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}.d5{animation-delay:.6s}
-@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}}
-/* sections */
-section{padding:64px 0;border-bottom:var(--b)}
-.sub{font-size:1.1rem;max-width:36em;font-weight:700}
-.perch{position:absolute;top:0;left:0;right:0;height:180px;z-index:2}.perch svg{position:absolute;right:18px;top:0;height:184px;width:auto}
-.hey{position:absolute;right:178px;top:34px;font-family:"Comic Neue","Comic Sans MS",sans-serif;font-weight:700;font-size:1.15rem;line-height:1.15;text-align:center;background:#fff;border:var(--b);border-radius:50%/46%;padding:.8em 1.1em}
-.hey:before,.hey:after{content:"";position:absolute;right:-15px;top:52%;border:9px solid transparent;border-left:16px solid var(--k);border-right:0;transform:rotate(12deg)}.hey:after{right:-9px;border-width:7px;border-left:13px solid #fff;margin-top:1px}
-.snap{display:block;width:92%;margin:2px auto -2px;overflow:visible}
-.js .t1,.js .t3,.js .t4,.js .t5{animation:pop .4s cubic-bezier(.2,1.3,.4,1) both}.js .t1{animation-delay:.7s}.js .t2{animation:snap .5s 1.5s cubic-bezier(.2,1.9,.35,1) both}.js .t3{animation-delay:2.1s}.js .t4{animation-delay:3.1s}.js .t5{animation-delay:3.6s}
-@keyframes snap{from{opacity:0;transform:scale(.1) rotate(-14deg)}}.ok{width:fit-content;padding:8px 16px}
-.js .sticky{transition:transform .2s}.js .sticky.off{transform:translateY(110%);visibility:hidden}
-.feats{display:grid;gap:30px;margin-top:30px}.feat{display:flex;gap:18px;align-items:flex-start}.feat p{margin:0}.ico{width:76px;height:76px;flex:none}
+.top{background:var(--y);overflow:hidden}
+header.wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:1.6rem;letter-spacing:-.03em;text-decoration:none}
+.logo img{width:50px;height:50px;object-fit:cover;object-position:50% 0;margin-bottom:-4px}
+nav{display:flex;gap:28px;font-weight:650}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{display:grid;gap:8px}
+.lead{font-size:1.22rem;line-height:1.5;margin:22px 0 28px;max-width:31em;font-weight:500}
+.micro{margin-top:16px;font-size:1rem;font-weight:500}
+.hero .pic{margin:0 -14px -6px}
+.hero .pic img{width:100%}
 
-.comic{display:flex;flex-direction:column;gap:14px;margin-top:28px}.row{display:flex;flex-direction:column;gap:14px}
-.pn{position:relative}.pn svg{display:block;width:100%;height:auto}.pn .boom{position:absolute;inset:0;overflow:visible;z-index:3;pointer-events:none}
-.bt{font-family:"Comic Neue","Comic Sans MS",Nunito,sans-serif;font-weight:700;text-anchor:middle;fill:#111}
-.bw text{font-family:Bangers,Impact,sans-serif;text-anchor:middle;stroke-linejoin:round}.fd{display:none}
-@media(min-width:760px){.row{flex-direction:row;gap:0}.fd{display:inline}.fm{display:none}
-.a,.d{width:47.28%}.b,.c{width:56.74%}.b,.d{margin-left:-4.02%}
-.a>svg{clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}.b>svg{clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
-.c>svg:first-child{clip-path:polygon(0 0,90% 0,100% 100%,0 100%)}.d>svg{clip-path:polygon(0 0,100% 0,100% 100%,12% 100%)}}
-.js .comic .bw{transform:scale(0);transform-origin:52% 36%}.js .comic .st{transform:scale(0);transform-origin:52% 36%}
-.js .comic .pp{opacity:0;transform:translateY(60px) rotate(6deg);transform-origin:70% 60%}
-.js .c.on .st{animation:boom .38s .15s cubic-bezier(.2,1.7,.4,1) forwards}.js .c.on .bw{animation:boom .45s .3s cubic-bezier(.2,1.9,.35,1) forwards}
-.js .d.on .pp{animation:paper .5s .95s cubic-bezier(.2,1.3,.4,1) forwards}
-@keyframes boom{to{transform:none}}@keyframes paper{to{opacity:1;transform:none}}
-/* before/after */
-.ba{display:grid;gap:22px;margin-top:26px;align-items:start}
-.side{border:var(--b);border-radius:var(--r);box-shadow:var(--sh);padding:20px;background:#fff;position:relative}
-.side .badge{position:absolute;top:-16px;left:18px;font-family:Bangers,Impact,sans-serif;font-size:1.3rem;letter-spacing:.05em;padding:.15em .6em;border:var(--b);border-radius:8px;background:var(--pink)}
-.side.after .badge{background:var(--g)}
-.wa{background:#E8DFD3;border:2px solid var(--k);border-radius:12px;padding:12px;margin-top:10px}
-.wa .msg{max-width:92%}
-.paper{border:2px solid var(--k);border-radius:10px;padding:14px;font-size:.84rem;margin-top:10px;background:#fff}
-.paper .hd{display:flex;justify-content:space-between;gap:10px;border-bottom:4px solid var(--n);padding-bottom:8px;margin-bottom:8px}
-.paper table{width:100%;border-collapse:collapse}.paper td{padding:4px 0;border-bottom:1px solid #e6e6e6}.paper td:last-child{text-align:right;white-space:nowrap;padding-left:8px}
-.paper .sum{margin-left:auto;width:62%;margin-top:6px}.paper .sum td{border:0;padding:1px 0}.paper .sum tr:last-child td{font-weight:900;font-size:1rem;border-top:2px solid var(--k);padding-top:4px}
-.paper .ft{margin-top:8px;font-size:.74rem;opacity:.7}
-/* features */
-.trades{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.trades span{background:var(--y);border:var(--b);border-radius:99px;padding:.35em 1em;font-weight:900;box-shadow:3px 3px 0 var(--k)}
-.trades span:nth-child(even){background:#fff}
+/* demo */
+section{padding:88px 0}
+.sub{font-size:1.15rem;color:var(--mut);margin-top:16px;max-width:36em}
+.demo{display:grid;grid-template-columns:minmax(0,1fr);margin-top:44px;align-items:start;justify-items:stretch}
+.say{background:#E3F8DA;border-radius:22px 22px 6px 22px;padding:22px 24px 24px}
+.aud{display:flex;align-items:center;gap:14px;color:#2B5C3E;font-weight:650;font-size:.95rem;font-variant-numeric:tabular-nums}
+.pl{width:46px;height:46px;border-radius:50%;background:var(--wa);display:grid;place-items:center;flex:none}
+.pl svg{width:20px;height:20px}
+.wv{flex:1;height:34px;display:block;min-width:0}
+.wv .bg{fill:#9CCBA0}.wv .fg{fill:var(--wa)}
+.words{font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.38;font-weight:600;letter-spacing:-.01em;margin-top:18px}
+.words span{transition:color .25s}
+.boom svg{display:block;width:100%;overflow:visible}.boom text{font-family:Archivo,Arial Black,sans-serif;font-weight:900;font-stretch:112%;text-anchor:middle;fill:var(--red);stroke:#fff;stroke-width:13px;paint-order:stroke;stroke-linejoin:round}
+.boom{justify-self:center;width:min(330px,82%);margin:-16px 0 -8px;position:relative;z-index:2}
+.doc{background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(17,27,46,.12),0 24px 60px -18px rgba(17,27,46,.32);padding:clamp(18px,3vw,34px);font:400 .92rem/1.45 Arial,Helvetica,sans-serif;position:relative}
+.dh{display:flex;justify-content:space-between;gap:14px;padding-bottom:14px;border-bottom:2px solid var(--blue)}
+.dh b{color:var(--blue);font-size:1.12rem;display:block}.dh div+div{text-align:right}
+.dc{padding:12px 0}.doc table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.doc th{background:var(--blue);color:#fff;text-align:left;padding:8px 10px;font-size:.86rem}
+.doc td{padding:10px;border-bottom:1px solid #D5D9DE}.doc td:last-child,.doc th:last-child{text-align:right;white-space:nowrap}
+.doc .q{color:#59616E;white-space:nowrap}
+.tot{margin:12px 0 0 auto;width:min(270px,100%)}.tot div{display:flex;justify-content:space-between;padding:5px 10px}.tot .t{background:var(--blue);color:#fff;font-weight:700;font-size:1.12rem;padding:9px 10px;margin-top:5px}
+.after{margin-top:28px;font-size:1.2rem;font-weight:600;max-width:34em;text-wrap:pretty}.pdf{display:inline-block;margin-top:14px;padding:8px 0;font-weight:700}
+.again{border:0;background:none;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:10px 0;color:inherit}
+.demo.pre .words span{color:#8FB39A}.demo.pre .words span.on{color:var(--ink)}
+.demo.pre .boom svg{transform:scale(0)}.demo.pre .doc{opacity:0;transform:translateY(26px)}
+.boom svg{transition:none}.demo.pop .boom svg{animation:pop .55s cubic-bezier(.2,1.5,.35,1) both}
+.demo.show .doc{opacity:1;transform:none;transition:opacity .35s,transform .55s cubic-bezier(.2,.9,.3,1)}
+@keyframes pop{0%{transform:scale(0) rotate(-10deg)}55%{transform:scale(1.28) rotate(3deg)}100%{transform:none}}
+
+/* conversation */
+.talk{background:var(--soft)}
+.row{display:grid;gap:22px;padding:40px 0;border-top:1px solid #D3DAE0}.row:first-of-type{margin-top:48px}.row:last-child{padding-bottom:0}
+.row p{color:var(--mut);margin-top:10px;max-width:26em}
+.chat{display:flex;flex-direction:column;gap:8px;font-size:1.06rem;line-height:1.42}
+.m{max-width:88%;padding:11px 15px;border-radius:16px}.me{align-self:flex-end;background:#D6F5C9;border-bottom-right-radius:5px}.bot{align-self:flex-start;background:#fff;border-bottom-left-radius:5px}
+.m dl{margin:8px 0;display:grid;grid-template-columns:1fr auto;gap:3px 22px;font-variant-numeric:tabular-nums}.m dd{margin:0;text-align:right}.m .s{font-weight:750}
+.st{display:block;color:var(--mut);font-size:.94rem}.go{display:block;margin-top:9px;padding-top:9px;border-top:1px solid var(--line);color:#176B3A;font-weight:650;text-align:center}
+
 /* price */
-.price-sec{background:var(--n);color:#fff}
-.price-sec h2{color:var(--y);text-shadow:4px 4px 0 var(--k)}
-.price{max-width:560px;margin:26px auto 0;background:#fff;color:var(--k);border:var(--b);border-radius:20px;box-shadow:10px 10px 0 var(--k);padding:28px;position:relative}
-.price .amt{font-family:Bangers,Impact,sans-serif;font-size:4.2rem;line-height:1;letter-spacing:.02em;margin:.1em 0}.price .amt small{font-family:Nunito,sans-serif;font-size:1.1rem;font-weight:900}
-.price ul{list-style:none;padding:0;margin:16px 0 24px}.price li{padding-left:34px;position:relative;margin:.65em 0;font-weight:700}
-.price li:before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 12 5 5 9-11' fill='none' stroke='%23111' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");position:absolute;left:0;top:-1px;width:24px;height:24px;display:grid;place-items:center;background-color:var(--g);border:2px solid var(--k);border-radius:6px}
-.price .burst{position:absolute;top:-24px;right:-10px;transform:rotate(8deg);background:var(--pink);border:var(--b);border-radius:12px;padding:.4em .7em;font-family:Bangers,Impact,sans-serif;font-size:1.3rem;letter-spacing:.04em;box-shadow:4px 4px 0 var(--k)}
-.price .btn{width:100%}
-/* faq */
-.faq{max-width:780px}
-.faq details{background:#fff;border:var(--b);border-radius:var(--r);box-shadow:4px 4px 0 var(--k);margin:14px 0;padding:0 18px}
-.faq summary{font-weight:900;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:12px 0}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--k);border-radius:8px;background:var(--y);font-size:1.2rem;line-height:1}
-.faq details[open] summary:after{content:"–"}
-.faq details p{margin:0 0 16px;font-weight:600}
-/* final */
-.final{background:var(--y);text-align:center}
-.final .mascot2{width:min(300px,76%);margin:0 auto 14px;display:block}
-.final .sub{margin:0 auto 1.4em}
-.skip{position:absolute;left:-999px;top:8px;z-index:20;background:#fff;border:var(--b);border-radius:8px;padding:.4em .8em;font-weight:900}.skip:focus{left:12px}
-footer{padding:28px 0;font-size:.9rem;font-weight:700}
-footer a{font-weight:900}
-.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:var(--b);display:flex;justify-content:center;z-index:9}
-.sticky .btn{width:100%;max-width:440px;box-shadow:4px 4px 0 var(--k)}
-@media(min-width:840px){body{padding-bottom:0}.sticky{display:none}
-.hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:56px;padding-bottom:84px}
-.feats{grid-template-columns:1fr 1fr;column-gap:56px}.ba{grid-template-columns:1fr 1fr}}
-@media(prefers-reduced-motion:reduce){.js .comic .bw,.js .comic .st,.js .comic .pp{transform:none!important;opacity:1!important}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<path id="hd" d="M40 106C38 66 66 44 104 44c40 0 64 26 63 62-1 36-28 58-64 58-36 0-61-22-63-58Z"/>
-<clipPath id="hdc"><use href="#hd"/></clipPath>
-<g id="face">
-  <g clip-path="url(#hdc)">
-    <path d="M30 30h150v150H30z" fill="#2B4075"/>
-    <path d="M36 112c20-24 52-34 84-32l60 6v44c-30-8-60-4-84 8-24 8-46 0-60-26Z" fill="#16203A"/>
-    <path d="M94 142c22-16 48-18 80-12v50H76c2-16 8-30 18-38Z" fill="#E63B33"/>
-    <path d="M34 116C52 90 84 78 118 80c22 1 40 4 60 9" fill="none" stroke="#fff" stroke-width="11"/>
-  </g>
-  <ellipse cx="110" cy="104" rx="18" ry="20" fill="#fff" stroke="#111" stroke-width="5"/>
-  <ellipse cx="149" cy="103" rx="12.500" ry="18" fill="#fff" stroke="#111" stroke-width="5"/>
-  <ellipse cx="116" cy="106" rx="9" ry="12" fill="#111"/><ellipse cx="152" cy="105" rx="7" ry="11" fill="#111"/>
-  <circle cx="119.500" cy="101" r="3.800" fill="#fff"/><circle cx="154.500" cy="100" r="3" fill="#fff"/>
-</g>
-<g id="beak">
-  <path d="M130 128c4 13 14 21 30 21 12 0 20-7 25-17-18-2-37-4-55-4Z" fill="#8E1B1B" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M126 126c4-10 14-15 26-14 22 2 38 10 53 22-26 2-53 0-79-8Z" fill="#FF9F1C" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
-</g>
-<g id="shut"><path d="M126 128c4-11 14-16 26-15 22 2 38 10 53 22-28 8-60 8-79-7Z" fill="#FF9F1C" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M130 130c22 6 46 8 70 5" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></g>
-<g id="hat">
-  <path d="M42 66C40 30 66 2 104 2c36 0 62 24 62 58-42-8-84-6-124 6Z" fill="#FFD23F"/>
-  <path d="M42 66C40 38 54 16 78 7 66 22 60 42 60 61Z" fill="#E9A800"/>
-  <path d="M42 66C40 30 66 2 104 2c36 0 62 24 62 58-42-8-84-6-124 6Z" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M94 58C90 34 94 12 104-3c5-5 17-5 21 1 9 14 13 36 11 57-14-1-28 0-42 3Z" fill="#FFE27A" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M36 74c-3-7 0-12 8-14 40-10 84-11 124-2 18 4 30 12 36 22 2 5-2 8-8 7-50-14-104-16-150-4-5 1-8-3-10-9Z" fill="#FFD23F" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-</g>
-<g id="head"><use href="#hd" stroke="#111" stroke-width="7"/><use href="#face"/><use href="#beak"/><use href="#hat" y="-7"/></g>
-<g id="headq"><use href="#hd" stroke="#111" stroke-width="7"/><use href="#face"/><use href="#shut"/><use href="#hat" y="-7"/></g>
-<g id="legs"><g id="lg" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M112 244v24m0 0-14 5m14-5 14 5M148 244v24m0 0-14 5m14-5 16 5" stroke="#111" stroke-width="14"/><path d="M112 244v24m0 0-14 5m14-5 14 5M148 244v24m0 0-14 5m14-5 16 5" stroke="#FF9F1C" stroke-width="6"/></g></g>
-<path id="bd" d="M84 128c-20 26-26 62-10 90 14 24 38 32 64 30 34-2 56-26 56-62 0-24-10-46-24-60Z"/>
-<clipPath id="bdc"><use href="#bd"/></clipPath>
-<g id="torso">
-  <path d="M76 188 16 220l20 8-10 16 24-2 0 16 50-34Z" fill="#16203A" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-  <use href="#legs"/>
-  <use href="#bd" fill="#2B4075" stroke="#111" stroke-width="7"/>
-  <g clip-path="url(#bdc)">
-    <path d="M112 110c-14 34-14 78 10 140l80 10V100Z" fill="#E63B33"/>
-    <path d="M176 120c12 30 10 90-30 128h60V120Z" fill="#B92A26"/>
-    <path d="M56 200c46 14 94 14 146-2v20c-52 16-100 16-146 2Z" fill="#8A5A2B" stroke="#111" stroke-width="5"/>
-    <rect x="128" y="204" width="26" height="22" rx="4" fill="#FFD23F" stroke="#111" stroke-width="5"/>
-  </g>
-</g>
-<path id="wing" d="M88 146c-24 10-36 36-32 68 9-2 15-6 20-11 0 9 2 16 7 23 8-4 13-11 15-18 4 6 9 9 14 11 15-26 7-61-24-73Z" fill="#4A66AC" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-<!-- standing -->
-<g id="chaz-stand"><use href="#torso"/><g transform="translate(26 -4)"><use href="#head"/></g><use href="#wing"/></g>
-<!-- listening: wing cupped behind the head -->
-<g id="chaz-listen"><use href="#torso"/><g transform="translate(30 -8) rotate(7 100 100)"><use href="#headq"/></g>
-  <path d="M96 196C66 190 44 160 44 116c10 1 17 5 21 10 1-9 5-16 11-21 7 6 11 13 12 21 6-6 12-8 18-8 4 24 4 50-10 78Z" fill="#4A66AC" stroke="#111" stroke-width="6" stroke-linejoin="round"/></g>
-<!-- flying, right to left mirrored by the caller -->
-<g id="chaz-fly">
-  <path d="M96 176 14 150l12 18-22 6 20 14-12 16 84 0Z" fill="#16203A" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M168 132C160 70 186 26 244 4c0 14-4 22-10 30 12-2 20 0 28 4-6 12-14 18-24 22 10 2 16 6 20 12-16 40-46 62-90 60Z" transform="translate(-10 0)" fill="#2B4075" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-  <path id="fb" d="M72 172c20-40 66-58 116-52 44 6 70 30 68 62-3 36-42 54-92 50-48-4-80-26-92-60Z" fill="#2B4075" stroke="#111" stroke-width="7"/>
-  <clipPath id="fbc"><path d="M72 172c20-40 66-58 116-52 44 6 70 30 68 62-3 36-42 54-92 50-48-4-80-26-92-60Z"/></clipPath>
-  <g clip-path="url(#fbc)"><path d="M90 204c50 2 110-10 180-60v120H90Z" fill="#E63B33"/><path d="M110 236c60 2 110-14 160-50v60H110Z" fill="#B92A26"/><path d="M112 110c-6 40 0 90 14 130l22 0c-14-40-18-90-12-134Z" fill="#8A5A2B" stroke="#111" stroke-width="5"/></g>
-  <g transform="translate(150 28) rotate(-6 100 100)"><use href="#head"/></g>
-  <path d="M170 162C120 150 84 108 78 40c14 4 21 11 27 20 2-13 8-22 17-29 9 9 13 19 15 31 8-7 16-10 26-10 22 36 30 74 7 110Z" fill="#4A66AC" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
-</g>
-<pattern id="ht" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="6" cy="6" r="2.6" fill="#111"/></pattern></defs></svg>
+.price{background:var(--navy);color:#fff}
+.pg{display:grid;gap:36px}
+.amt{font-size:clamp(4.2rem,11vw,8rem);font-weight:850;font-stretch:112%;letter-spacing:-.045em;line-height:.95;margin:22px 0 34px;white-space:nowrap;color:var(--y);font-variant-numeric:tabular-nums}
+.amt span{font-size:.27em;letter-spacing:-.01em;font-weight:700;color:#fff;margin-left:.3em}
+.price .btn{background:var(--y);color:var(--ink)}.price .btn:hover{background:#FFD95F}.price :focus-visible{outline-color:#fff}
+.price ul{list-style:none;margin:0;padding:0}.price li{padding:18px 0;border-top:1px solid rgba(255,255,255,.2);color:#D5DCE8}.price li b{display:block;color:#fff;font-size:1.12rem}
 
-
-<a class="skip" href="#main">Saltar al contenido</a>
-
-<header class="top"><div class="wrap">
-  <a class="logo" href="https://chaz.cl" aria-label="Chaz, inicio">
-    <svg viewBox="26 -14 190 186" aria-hidden="true"><use href="#head"/></svg>
-    Chaz</a>
-  <nav><a href="#precio">Precio</a></nav>
-</div></header>
-
-<main id="main">
-<div class="hero dots">
-  <div class="wrap">
-    <div>
-      <span class="tag pop">Para maestros y técnicos en Chile</span>
-      <h1 class="pop d1">Manda un audio.<br><span class="hl">Recibe la cotización.</span></h1>
-      <p class="lead pop d2">Cuéntale el trabajo a Chaz por WhatsApp, como se lo contarías a un ayudante. En un minuto tienes un PDF con tu nombre, tu RUT y el neto, IVA y total bien calculados, listo para mandarle a tu cliente.</p>
-      <div class="pop d3"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Probar gratis en WhatsApp</a></div>
-      <p class="micro pop d4"><span>5 cotizaciones gratis</span> · <span>sin tarjeta</span> · <span>sin instalar nada</span></p>
-      <p class="alt pop d4">¿No tienes WhatsApp en este equipo? <a class="link" href="https://chat.chaz.cl">Pruébalo en la web</a></p>
-    </div>
-
-    <div class="stage">
-      <div class="perch" aria-hidden="true"><span class="hey">¡Mándame<br>el audio!</span><svg viewBox="8 -20 230 304"><use href="#chaz-stand"/></svg></div>
-      <div class="phone" role="img" aria-label="Ejemplo: el maestro manda un audio de 38 segundos, Chaz responde con el resumen de la cotización por $357.553, el maestro dice ok y recibe el PDF.">
-        <div class="bar"><svg viewBox="26 -14 190 186"><use href="#head"/></svg><div>Chaz<small>en línea</small></div></div>
-        <div class="chat">
-          <div class="msg me t1"><div class="audio"><span class="play"></span><span class="wave"></span><span>0:38</span></div></div>
-          <svg class="snap t2" viewBox="-14 6 500 206"><g class="bm"><g transform="translate(6 14) scale(.87)"><g transform="translate(6 14) scale(.87)"><g transform="translate(6 14) scale(.87)"><g class="bw"><text x="67" y="188" font-size="130" transform="rotate(-10 58 178)" fill="#111" stroke="#111" stroke-width="22">¡</text><text x="127" y="196" font-size="176" transform="rotate(-9 118 186)" fill="#111" stroke="#111" stroke-width="22">C</text><text x="209" y="186" font-size="186" transform="rotate(-4 200 176)" fill="#111" stroke="#111" stroke-width="22">H</text><text x="297" y="188" font-size="192" transform="rotate(2 288 178)" fill="#111" stroke="#111" stroke-width="22">A</text><text x="381" y="196" font-size="200" transform="rotate(7 372 186)" fill="#111" stroke="#111" stroke-width="22">Z</text><text x="449" y="206" font-size="176" transform="rotate(12 440 196)" fill="#111" stroke="#111" stroke-width="22">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#111" stroke="#111" stroke-width="20">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#111" stroke="#111" stroke-width="20">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#111" stroke="#111" stroke-width="20">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#111" stroke="#111" stroke-width="20">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#111" stroke="#111" stroke-width="20">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#111" stroke="#111" stroke-width="20">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#fff" stroke="#fff" stroke-width="8">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#fff" stroke="#fff" stroke-width="8">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#fff" stroke="#fff" stroke-width="8">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#fff" stroke="#fff" stroke-width="8">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#fff" stroke="#fff" stroke-width="8">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#fff" stroke="#fff" stroke-width="8">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#FFD23F" stroke="#111" stroke-width="0">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#FFD23F" stroke="#111" stroke-width="0">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#FFD23F" stroke="#111" stroke-width="0">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#FFD23F" stroke="#111" stroke-width="0">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#FFD23F" stroke="#111" stroke-width="0">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#FFD23F" stroke="#111" stroke-width="0">!</text></g></g></g></svg>
-          <div class="msg bot t3">Entendí esto para <b>Cliente Ejemplo</b> (Ñuñoa):
-            <table>
-              <tr><td>Instalación split 12.000 BTU</td><td>$180.000</td></tr>
-              <tr><td>Cañería de cobre 3,5 ml</td><td>$45.465</td></tr>
-              <tr><td>Soporte condensadora</td><td>$25.000</td></tr>
-              <tr><td>Perforación muro 2 hr</td><td>$50.000</td></tr>
-              <tr><td>Neto</td><td>$300.465</td></tr>
-              <tr><td>IVA 19%</td><td>$57.088</td></tr>
-              <tr class="tot"><td>Total</td><td>$357.553</td></tr>
-            </table>
-            ¿Está bien? Responde <b>ok</b> o dime qué cambio.</div>
-          <div class="msg me ok t4">ok</div>
-          <div class="msg bot t5"><div class="pdf"><b>PDF</b><div>Cotizacion-COT-2026-0001.pdf<small>lista para reenviar</small></div></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
+/* faq, end */
+.fg2{display:grid;gap:28px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:700;font-size:1.13rem}summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:11px;height:11px;border:solid var(--mut);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin:5px 5px 0 0;flex:none;transition:transform .2s}details[open] summary:after{transform:rotate(-135deg);margin-top:11px}
+details p{padding:0 40px 22px 0;color:var(--mut)}
+.end{background:var(--y);padding:64px 0 0;overflow:hidden}.eg{display:grid;gap:10px;align-items:end}.end .sub{color:var(--ink);margin-bottom:28px}
+.end img{width:min(420px,96%);margin:0 auto -14px}
+footer{padding:30px 0;font-size:.95rem;color:var(--mut)}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 0 var(--line);z-index:5;transition:transform .2s}.sticky .btn{width:100%}
+.sticky.off{transform:translateY(105%);visibility:hidden}
+@media(max-width:350px){.amt{font-size:3.7rem}}
+@media(max-width:480px){.doc{font-size:.84rem;padding:20px 16px}.doc td,.doc th{padding-left:7px;padding-right:7px}.dh b{font-size:1rem}.wrap{padding:0 20px}}
+@media(max-width:899px){.hero .btn,.end .btn,.price .btn{width:100%}section{padding:68px 0}.end{padding:60px 0 0}nav .w{display:none}footer{padding-bottom:100px}}
+@media(min-width:900px){.sticky{display:none}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;min-height:min(680px,calc(100vh - 90px))}.hero .txt{padding:20px 0 56px}.hero .pic{margin:0 -70px 0 -20px;align-self:end}
+.demo{grid-template-columns:minmax(0,1fr) 220px minmax(0,1.2fr)}.boom{width:282px;margin:150px -26px 0 -36px}.demo>*{grid-row:1}.demo>:nth-child(1),.after{grid-column:1}.demo>:nth-child(2){grid-column:2}.demo>:nth-child(3){grid-column:3}.after{align-self:end;margin-bottom:58px}
+.row{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center}
+.pg{grid-template-columns:1fr 1fr;gap:80px;align-items:center}.fg2{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:64px}
+.eg{grid-template-columns:1.1fr .9fr}.end .tx{padding-bottom:84px;align-self:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head><body>
+<a class="skip" href="#como">Saltar al contenido</a>
+<div class="top">
+<header class="wrap"><a class="logo" href="/"><img src="img/avatar.webp" width="46" height="46" alt="">Chaz</a>
+<nav><a class="w" href="#como">Cómo funciona</a><a href="#precio">Precio</a><a class="w" href="#preguntas">Preguntas</a></nav></header>
+<div class="wrap hero">
+<div class="txt">
+<h1>Manda un audio. Recibe la cotización.</h1>
+<p class="lead">Chaz es tu ayudante automático en WhatsApp. Le cuentas el trabajo y te devuelve un PDF con tu nombre, tu RUT y las cuentas hechas, listo para tu cliente.</p>
+<a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15L2 22l5.1-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1c-1.6 0-3.1-.45-4.4-1.25l-.3-.18-3.04.9.92-2.96-.2-.3a8.1 8.1 0 1 1 7.02 3.8Zm4.5-6.06c-.25-.13-1.46-.72-1.69-.8-.22-.08-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-1.46-.73-2.42-1.3-3.38-2.95-.26-.44.25-.41.73-1.36.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.76-1.84-.2-.48-.4-.42-.55-.42h-.47c-.17 0-.43.06-.66.31-.22.25-.86.84-.86 2.06s.88 2.4 1 2.56c.13.17 1.74 2.66 4.22 3.73 1.57.68 2.18.73 2.97.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>Probar gratis en WhatsApp</a>
+<p class="micro">5 cotizaciones gratis en 14 días, sin tarjeta. ¿Sin WhatsApp a mano? <a href="https://chat.chaz.cl">Pruébalo en la web</a>.</p>
 </div>
+<div class="pic"><img src="img/hero.webp" width="1320" height="1110" fetchpriority="high" alt="Chaz, un pájaro de pecho rojo con casco blanco y cinturón de herramientas, muestra una cotización terminada"></div>
+</div></div>
 
-<section>
-  <div class="wrap">
-    <h2>Tú hablas, Chaz cotiza</h2>
-    <p class="sub">La primera vez te pide 5 datos de tu negocio. Después es siempre así:</p>
-    <div class="comic"><div class="row"><div class="pn a"><svg viewBox="0 0 400 400" role="img" aria-label="Viñeta 1. Martes, 18:40, en una obra. El cliente pregunta: Maestro, ¿cuánto me sale todo esto?">
-<path d="M0 0h400v400H0z" fill="#A9DDF0"/><path d="M0 0h400v110H0z" fill="url(#ht)" opacity=".13"/>
-<path d="M0 326h400v74H0z" fill="#D79B5B"/><path d="M0 326h400M0 362h400M90 326l-30 74M210 326l-10 74M320 326l20 74" stroke="#111" stroke-width="4"/>
-<path d="M28 84h128v116H28z" fill="#FFD98A" stroke="#111" stroke-width="6"/>
-<path d="M31 197v-34l28-34 20 22 26-38 48 52v32Z" fill="#6C7FB5" stroke="#111" stroke-width="4" stroke-linejoin="round"/><path d="m47 143 12-14 11 12-8 5-6-4ZM92 132l13-19 17 18-9 7-8-6-7 5Z" fill="#fff"/>
-<circle cx="134" cy="106" r="10" fill="#FF7A3D"/><path d="M92 84v116M18 204h148" stroke="#111" stroke-width="6" stroke-linecap="round"/>
-<path d="M352 118c18 30-8 60 6 96s-4 70 4 112" fill="none" stroke="#111" stroke-width="15"/><path d="M352 118c18 30-8 60 6 96s-4 70 4 112" fill="none" stroke="#E08A3C" stroke-width="7"/>
-<rect x="192" y="62" width="180" height="66" rx="12" fill="#fff" stroke="#111" stroke-width="6"/><path d="M204 108h156" stroke="#111" stroke-width="5"/><path d="M212 118h140" stroke="#9AA7BD" stroke-width="4"/><circle cx="352" cy="84" r="5" fill="#25D366" stroke="#111" stroke-width="3"/>
-<g fill="none" stroke-linecap="round"><path d="M232 150 186 384M262 150l40 234M224 196h46M216 244h62M208 292h78M199 340h96" stroke="#111" stroke-width="17"/><path d="M232 150 186 384M262 150l40 234M224 196h46M216 244h62M208 292h78M199 340h96" stroke="#FFD23F" stroke-width="8"/><path d="M226 150h42" stroke="#111" stroke-width="20"/><path d="M228 150h38" stroke="#E63B33" stroke-width="10"/></g>
-<g transform="translate(24 204) scale(.6)"><use href="#head"/></g>
-<path d="M26 298h160v78H26z" fill="#E63B33" stroke="#111" stroke-width="6" stroke-linejoin="round"/><path d="M26 326h160" stroke="#111" stroke-width="5"/><rect x="92" y="316" width="28" height="22" rx="3" fill="#FFD23F" stroke="#111" stroke-width="5"/>
-<g><rect x="18" y="18" width="164" height="38" fill="#FFF3C4" stroke="#111" stroke-width="5"/><text class="bt" x="100.0" y="44" font-size="20">MARTES, 18:40</text></g>
-<g><path d="M322 262Q357 294 376 318Q333 297 286 276Z" fill="#fff" stroke="#111" stroke-width="10" stroke-linejoin="round"/><path d="M146 232C146 192 168 180 256 180S366 192 366 232S344 284 256 284S146 272 146 232Z" fill="#fff" stroke="#111" stroke-width="10"/><path d="M322 262Q357 294 376 318Q333 297 286 276Z" fill="#fff"/><path d="M146 232C146 192 168 180 256 180S366 192 366 232S344 284 256 284S146 272 146 232Z" fill="#fff"/><g class="bt" font-size="20"><text x="256" y="228">MAESTRO, ¿CUÁNTO</text><text x="256" y="250">ME SALE TODO?</text></g></g>
-<path class="fd" d="M0 0H400L352 400H0Z" fill="none" stroke="#111" stroke-width="12"/><path class="fm" d="M0 0h400v400H0Z" fill="none" stroke="#111" stroke-width="12"/></svg></div><div class="pn b"><svg viewBox="0 0 480 400" role="img" aria-label="Viñeta 2. El maestro manda un audio: La instalación son 180 lucas, tres metros y medio de cañería. Chaz escucha con atención.">
-<path d="M0 0h480v400H0z" fill="#FFD23F"/><path d="M330 260L968 214L968 306ZM330 260L948 427L911 529ZM330 260L851 632L787 708ZM330 260L697 784L600 840ZM330 260L496 878L385 898ZM330 260L259 896L179 882ZM330 260L45 833L-24 793ZM330 260L-118 717L-198 622ZM330 260L-254 522L-286 435ZM330 260L-308 306L-308 214ZM330 260L-291 105L-245 -20ZM330 260L-192 -110L-125 -190ZM330 260L-42 -260L66 -323ZM330 260L168 -359L271 -377ZM330 260L385 -378L497 -358ZM330 260L612 -315L687 -271ZM330 260L782 -193L855 -106ZM330 260L907 -17L950 102Z" fill="#FFE68A"/><path d="M0 280h480v120H0z" fill="url(#ht)" opacity=".12"/>
-<g transform="rotate(-7 150 290)"><rect x="70" y="146" width="164" height="300" rx="24" fill="#111"/><rect x="80" y="158" width="144" height="290" rx="14" fill="#EDE4D6"/><path d="M80 172a14 14 0 0 1 14-14h116a14 14 0 0 1 14 14v28H80Z" fill="#1B2A4A"/><g transform="translate(84 158) scale(.21)"><use href="#head"/></g><text x="134" y="187" font-family="Bangers,Impact,sans-serif" font-size="22" fill="#fff" letter-spacing="1">CHAZ</text>
-<path d="M98 212h116v40H98z" fill="#D9FDD3" stroke="#111" stroke-width="4" stroke-linejoin="round"/><path d="M104 224v16l10-8Z" fill="#111"/><rect x="118" y="228.0" width="5" height="8" rx="2" fill="#111"/><rect x="126" y="223.0" width="5" height="18" rx="2" fill="#111"/><rect x="134" y="218.0" width="5" height="28" rx="2" fill="#111"/><rect x="142" y="225.0" width="5" height="14" rx="2" fill="#111"/><rect x="150" y="215.0" width="5" height="34" rx="2" fill="#111"/><rect x="158" y="221.0" width="5" height="22" rx="2" fill="#111"/><rect x="166" y="227.0" width="5" height="10" rx="2" fill="#111"/><rect x="174" y="217.0" width="5" height="30" rx="2" fill="#111"/><rect x="182" y="223.0" width="5" height="18" rx="2" fill="#111"/><rect x="190" y="219.0" width="5" height="26" rx="2" fill="#111"/><rect x="198" y="226.0" width="5" height="12" rx="2" fill="#111"/><rect x="206" y="228.0" width="5" height="8" rx="2" fill="#111"/>
-<circle cx="152" cy="318" r="38" fill="#25D366" stroke="#111" stroke-width="6"/><rect x="142" y="294" width="20" height="32" rx="10" fill="#fff" stroke="#111" stroke-width="4"/><path d="M133 314c0 26 38 26 38 0M152 334v11" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></g>
-<path d="M250 236q12 20 2 44M268 222q20 34 4 72" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
-<g transform="translate(262 146) scale(.88)"><use href="#chaz-listen"/></g>
-<g><path d="M116 100Q83 134 34 160Q99 139 160 118Z" fill="#fff" stroke="#111" stroke-width="10" stroke-linejoin="round"/><path d="M76 72C76 27 113 14 262 14S448 27 448 72S411 130 262 130S76 117 76 72Z" fill="#fff" stroke="#111" stroke-width="10"/><path d="M116 100Q83 134 34 160Q99 139 160 118Z" fill="#fff"/><path d="M76 72C76 27 113 14 262 14S448 27 448 72S411 130 262 130S76 117 76 72Z" fill="#fff"/><g class="bt" font-size="21"><text x="262" y="56">LA INSTALACIÓN SON 180 LUCAS,</text><text x="262" y="79">TRES METROS Y MEDIO</text><text x="262" y="103">DE CAÑERÍA…</text></g></g>
-<path class="fd" d="M48 0H480V400H0Z" fill="none" stroke="#111" stroke-width="12"/><path class="fm" d="M0 0h480v400H0Z" fill="none" stroke="#111" stroke-width="12"/></svg></div></div><div class="row"><div class="pn c"><svg viewBox="0 0 480 400" role="img" aria-label="Viñeta 3. ¡CHAZ! Chaz sale volando con la cotización lista en el pico.">
-<path d="M0 0h480v400H0z" fill="#E63B33"/><path d="M240 150L879 119L879 181ZM240 150L871 258L849 347ZM240 150L820 421L792 473ZM240 150L745 543L691 604ZM240 150L627 660L580 692ZM240 150L496 736L437 759ZM240 150L363 778L271 789ZM240 150L194 788L132 781ZM240 150L50 761L-23 733ZM240 150L-93 696L-153 655ZM240 150L-215 601L-262 547ZM240 150L-309 479L-343 415ZM240 150L-373 333L-388 273ZM240 150L-399 193L-399 107ZM240 150L-388 25L-374 -31ZM240 150L-341 -119L-311 -175ZM240 150L-257 -253L-220 -295ZM240 150L-150 -358L-97 -394ZM240 150L-19 -435L46 -460ZM240 150L119 -478L207 -489ZM240 150L283 -489L351 -480ZM240 150L439 -458L494 -437ZM240 150L577 -394L629 -358ZM240 150L687 -308L748 -239ZM240 150L793 -172L819 -122ZM240 150L851 -41L870 35Z" fill="#B92A26"/><path d="M0 0h480v400H0z" fill="url(#ht)" opacity=".10"/>
-<g class="st"><path d="M248 -35L282 21L348 -29L350 33L433 8L402 65L460 72L418 110L532 125L431 153L520 193L395 190L456 246L362 224L387 290L313 253L291 295L248 253L202 304L178 261L103 297L136 223L26 252L100 191L-10 190L84 152L13 128L64 107L27 69L114 75L54 2L147 35L157 -12L212 16Z" fill="#fff" stroke="#111" stroke-width="8" stroke-linejoin="round"/></g>
-<path d="M10 300h96M30 326h84M4 352h112M46 378h60" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
-<g class="fl" transform="translate(96 184) scale(.8)"><use href="#chaz-fly"/><g transform="rotate(9 352 170)"><path d="M322 166h72v88h-72z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/><path d="M322 166h72v18h-72z" fill="#1B2A4A"/><path d="M332 198h52M332 212h52M332 226h34" stroke="#111" stroke-width="5"/></g></g>
-<path class="fd" d="M0 0H432L480 400H0Z" fill="none" stroke="#111" stroke-width="12"/><path class="fm" d="M0 0h480v400H0Z" fill="none" stroke="#111" stroke-width="12"/></svg>
-<svg class="boom" viewBox="0 0 480 400" aria-hidden="true"><g transform="translate(6 14) scale(.87)"><g transform="translate(6 14) scale(.87)"><g transform="translate(6 14) scale(.87)"><g class="bw"><text x="67" y="188" font-size="130" transform="rotate(-10 58 178)" fill="#111" stroke="#111" stroke-width="22">¡</text><text x="127" y="196" font-size="176" transform="rotate(-9 118 186)" fill="#111" stroke="#111" stroke-width="22">C</text><text x="209" y="186" font-size="186" transform="rotate(-4 200 176)" fill="#111" stroke="#111" stroke-width="22">H</text><text x="297" y="188" font-size="192" transform="rotate(2 288 178)" fill="#111" stroke="#111" stroke-width="22">A</text><text x="381" y="196" font-size="200" transform="rotate(7 372 186)" fill="#111" stroke="#111" stroke-width="22">Z</text><text x="449" y="206" font-size="176" transform="rotate(12 440 196)" fill="#111" stroke="#111" stroke-width="22">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#111" stroke="#111" stroke-width="20">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#111" stroke="#111" stroke-width="20">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#111" stroke="#111" stroke-width="20">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#111" stroke="#111" stroke-width="20">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#111" stroke="#111" stroke-width="20">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#111" stroke="#111" stroke-width="20">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#fff" stroke="#fff" stroke-width="8">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#fff" stroke="#fff" stroke-width="8">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#fff" stroke="#fff" stroke-width="8">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#fff" stroke="#fff" stroke-width="8">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#fff" stroke="#fff" stroke-width="8">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#fff" stroke="#fff" stroke-width="8">!</text><text x="58" y="178" font-size="130" transform="rotate(-10 58 178)" fill="#FFD23F" stroke="#111" stroke-width="0">¡</text><text x="118" y="186" font-size="176" transform="rotate(-9 118 186)" fill="#FFD23F" stroke="#111" stroke-width="0">C</text><text x="200" y="176" font-size="186" transform="rotate(-4 200 176)" fill="#FFD23F" stroke="#111" stroke-width="0">H</text><text x="288" y="178" font-size="192" transform="rotate(2 288 178)" fill="#FFD23F" stroke="#111" stroke-width="0">A</text><text x="372" y="186" font-size="200" transform="rotate(7 372 186)" fill="#FFD23F" stroke="#111" stroke-width="0">Z</text><text x="440" y="196" font-size="176" transform="rotate(12 440 196)" fill="#FFD23F" stroke="#111" stroke-width="0">!</text></g></g></svg></div><div class="pn d"><svg viewBox="0 0 400 400" role="img" aria-label="Viñeta 4. Un minuto después, Chaz muestra la cotización: neto $300.465, IVA $57.088, total $357.553, y pregunta si está bien.">
-<path d="M0 0h400v400H0z" fill="#25D366"/><path d="M290 210L848 165L848 255ZM290 210L822 386L790 462ZM290 210L719 570L650 639ZM290 210L543 710L464 742ZM290 210L330 769L250 769ZM290 210L122 744L31 706ZM290 210L-58 648L-148 558ZM290 210L-201 479L-247 367ZM290 210L-267 269L-267 151ZM290 210L-243 38L-209 -45ZM290 210L-142 -147L-67 -222ZM290 210L34 -288L119 -323ZM290 210L247 -348L333 -348ZM290 210L466 -322L542 -290ZM290 210L653 -216L716 -153ZM290 210L780 -62L828 56Z" fill="#4FE287"/><path d="M0 290h400v110H0z" fill="url(#ht)" opacity=".14"/>
-<g class="pp"><g transform="rotate(4 290 230)"><path d="M196 74h186v288H196z" fill="#111" transform="translate(8 9)"/><path d="M196 74h186v288H196z" fill="#fff" stroke="#111" stroke-width="6"/><path d="M196 74h186v44H196z" fill="#1B2A4A" stroke="#111" stroke-width="6"/><text x="289" y="105" font-family="Bangers,Impact,sans-serif" font-size="27" fill="#fff" text-anchor="middle" letter-spacing="1.500">COTIZACIÓN</text>
-<path d="M212 142h86M212 166h72M212 190h92M212 214h64" stroke="#8792A6" stroke-width="8" stroke-linecap="round"/><path d="M338 142h28M334 166h32M340 190h26M338 214h28" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><path d="M210 236h158" stroke="#111" stroke-width="4"/>
-<g font-family="Nunito,sans-serif" font-weight="800" font-size="18" fill="#111"><text x="210" y="262">Neto</text><text x="368" y="262" text-anchor="end">$300.465</text><text x="210" y="286">IVA 19%</text><text x="368" y="286" text-anchor="end">$57.088</text></g>
-<path d="M204 300h170v44H204z" fill="#FFD23F" stroke="#111" stroke-width="5"/><g font-family="Nunito,sans-serif" font-weight="900" font-size="20" fill="#111"><text x="213" y="330">Total</text><text x="366" y="330" text-anchor="end">$357.553</text></g></g></g>
-<g transform="translate(22 198) scale(.7)"><use href="#chaz-stand"/></g>
-<g><rect x="18" y="18" width="246" height="38" fill="#FFF3C4" stroke="#111" stroke-width="5"/><text class="bt" x="141.0" y="44" font-size="20">UN MINUTO DESPUÉS…</text></g>
-<g><path d="M112 156Q139 188 150 212Q150 180 146 148Z" fill="#fff" stroke="#111" stroke-width="10" stroke-linejoin="round"/><path d="M14 122C14 88 31 78 100 78S186 88 186 122S169 166 100 166S14 156 14 122Z" fill="#fff" stroke="#111" stroke-width="10"/><path d="M112 156Q139 188 150 212Q150 180 146 148Z" fill="#fff"/><path d="M14 122C14 88 31 78 100 78S186 88 186 122S169 166 100 166S14 156 14 122Z" fill="#fff"/><g class="bt" font-size="22"><text x="100" y="117">¿ESTÁ BIEN?</text><text x="100" y="142">DIME OK.</text></g></g>
-<path class="fd" d="M0 0H400V400H48Z" fill="none" stroke="#111" stroke-width="12"/><path class="fm" d="M0 0h400v400H0Z" fill="none" stroke="#111" stroke-width="12"/></svg></div></div></div>
-  </div>
-</section>
+<main>
+<section id="como"><div class="wrap">
+<h2>Tú lo dices. Chaz lo deja por escrito.</h2>
+<div class="demo" id="demo">
+<div><div class="say"><div class="aud"><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="#fff" stroke="none"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg></span><svg class="wv" viewBox="0 0 200 34" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="cp"><rect id="fg" width="200" height="34"/></clipPath></defs><g class="bg"><rect x="0" y="15" width="3" height="4" rx="1.5"/><rect x="5" y="15" width="3" height="4" rx="1.5"/><rect x="10" y="11" width="3" height="12" rx="1.5"/><rect x="15" y="15" width="3" height="4" rx="1.5"/><rect x="20" y="15" width="3" height="4" rx="1.5"/><rect x="25" y="14" width="3" height="7" rx="1.5"/><rect x="30" y="6" width="3" height="21" rx="1.5"/><rect x="35" y="5" width="3" height="24" rx="1.5"/><rect x="40" y="9" width="3" height="15" rx="1.5"/><rect x="45" y="14" width="3" height="6" rx="1.5"/><rect x="50" y="13" width="3" height="9" rx="1.5"/><rect x="55" y="14" width="3" height="6" rx="1.5"/><rect x="60" y="14" width="3" height="5" rx="1.5"/><rect x="65" y="15" width="3" height="4" rx="1.5"/><rect x="70" y="14" width="3" height="6" rx="1.5"/><rect x="75" y="9" width="3" height="15" rx="1.5"/><rect x="80" y="7" width="3" height="19" rx="1.5"/><rect x="85" y="5" width="3" height="24" rx="1.5"/><rect x="90" y="9" width="3" height="16" rx="1.5"/><rect x="95" y="14" width="3" height="5" rx="1.5"/><rect x="100" y="14" width="3" height="5" rx="1.5"/><rect x="105" y="10" width="3" height="15" rx="1.5"/><rect x="110" y="6" width="3" height="22" rx="1.5"/><rect x="115" y="9" width="3" height="17" rx="1.5"/><rect x="120" y="5" width="3" height="23" rx="1.5"/><rect x="125" y="15" width="3" height="4" rx="1.5"/><rect x="130" y="10" width="3" height="14" rx="1.5"/><rect x="135" y="7" width="3" height="20" rx="1.5"/><rect x="140" y="12" width="3" height="10" rx="1.5"/><rect x="145" y="15" width="3" height="5" rx="1.5"/><rect x="150" y="13" width="3" height="8" rx="1.5"/><rect x="155" y="15" width="3" height="4" rx="1.5"/><rect x="160" y="3" width="3" height="28" rx="1.5"/><rect x="165" y="8" width="3" height="17" rx="1.5"/><rect x="170" y="10" width="3" height="15" rx="1.5"/><rect x="175" y="15" width="3" height="5" rx="1.5"/><rect x="180" y="6" width="3" height="21" rx="1.5"/><rect x="185" y="8" width="3" height="17" rx="1.5"/><rect x="190" y="8" width="3" height="18" rx="1.5"/><rect x="195" y="6" width="3" height="23" rx="1.5"/></g><g class="fg" clip-path="url(#cp)"><rect x="0" y="15" width="3" height="4" rx="1.5"/><rect x="5" y="15" width="3" height="4" rx="1.5"/><rect x="10" y="11" width="3" height="12" rx="1.5"/><rect x="15" y="15" width="3" height="4" rx="1.5"/><rect x="20" y="15" width="3" height="4" rx="1.5"/><rect x="25" y="14" width="3" height="7" rx="1.5"/><rect x="30" y="6" width="3" height="21" rx="1.5"/><rect x="35" y="5" width="3" height="24" rx="1.5"/><rect x="40" y="9" width="3" height="15" rx="1.5"/><rect x="45" y="14" width="3" height="6" rx="1.5"/><rect x="50" y="13" width="3" height="9" rx="1.5"/><rect x="55" y="14" width="3" height="6" rx="1.5"/><rect x="60" y="14" width="3" height="5" rx="1.5"/><rect x="65" y="15" width="3" height="4" rx="1.5"/><rect x="70" y="14" width="3" height="6" rx="1.5"/><rect x="75" y="9" width="3" height="15" rx="1.5"/><rect x="80" y="7" width="3" height="19" rx="1.5"/><rect x="85" y="5" width="3" height="24" rx="1.5"/><rect x="90" y="9" width="3" height="16" rx="1.5"/><rect x="95" y="14" width="3" height="5" rx="1.5"/><rect x="100" y="14" width="3" height="5" rx="1.5"/><rect x="105" y="10" width="3" height="15" rx="1.5"/><rect x="110" y="6" width="3" height="22" rx="1.5"/><rect x="115" y="9" width="3" height="17" rx="1.5"/><rect x="120" y="5" width="3" height="23" rx="1.5"/><rect x="125" y="15" width="3" height="4" rx="1.5"/><rect x="130" y="10" width="3" height="14" rx="1.5"/><rect x="135" y="7" width="3" height="20" rx="1.5"/><rect x="140" y="12" width="3" height="10" rx="1.5"/><rect x="145" y="15" width="3" height="5" rx="1.5"/><rect x="150" y="13" width="3" height="8" rx="1.5"/><rect x="155" y="15" width="3" height="4" rx="1.5"/><rect x="160" y="3" width="3" height="28" rx="1.5"/><rect x="165" y="8" width="3" height="17" rx="1.5"/><rect x="170" y="10" width="3" height="15" rx="1.5"/><rect x="175" y="15" width="3" height="5" rx="1.5"/><rect x="180" y="6" width="3" height="21" rx="1.5"/><rect x="185" y="8" width="3" height="17" rx="1.5"/><rect x="190" y="8" width="3" height="18" rx="1.5"/><rect x="195" y="6" width="3" height="23" rx="1.5"/></g></svg><span>0:21</span></div>
+<p class="words"><span>“Instalar un split de doce mil, ciento ochenta lucas.</span> <span>Tres metros y medio de cañería, a doce novecientos noventa el metro.</span> <span>El soporte, veinticinco lucas.</span> <span>Y dos horas perforando, a veinticinco la hora. Más IVA.”</span></p></div><button class="again" type="button" hidden>Ver de nuevo</button></div>
+<div class="boom"><svg viewBox="0 0 670 210" role="img" aria-label="¡Chaz!"><text x="30" y="178" font-size="118" transform="rotate(-9 30 118)">¡</text><text x="122" y="184" font-size="166" transform="rotate(-6 122 124)">C</text><text x="258" y="176" font-size="172" transform="rotate(-3 258 116)">H</text><text x="396" y="176" font-size="180" transform="rotate(2 396 116)">A</text><text x="528" y="180" font-size="186" transform="rotate(5 528 120)">Z</text><text x="626" y="178" font-size="190" transform="rotate(9 626 118)">!</text></svg></div>
+<div><div class="doc">
+<div class="dh"><div><b>Climatización Ejemplo SpA</b>RUT 76.123.456-0</div><div><b>COTIZACIÓN</b>COT-2026-0001</div></div>
+<div class="dc">Señor(es): Cliente Ejemplo, Ñuñoa</div>
+<table><thead><tr><th>Cant.</th><th>Descripción</th><th>Total</th></tr></thead><tbody>
+<tr><td class="q">1 un</td><td>Instalación equipo split 12.000 BTU</td><td>$180.000</td></tr>
+<tr><td class="q">3,5 ml</td><td>Cañería de cobre con aislación</td><td>$45.465</td></tr>
+<tr><td class="q">1 un</td><td>Soporte metálico condensadora</td><td>$25.000</td></tr>
+<tr><td class="q">2 hr</td><td>Perforación de muro</td><td>$50.000</td></tr></tbody></table>
+<div class="tot"><div><span>Neto</span><span>$300.465</span></div><div><span>IVA (19%)</span><span>$57.088</span></div><div class="t"><span>TOTAL</span><span>$357.553</span></div></div>
+</div><a class="pdf" href="ejemplo-cotizacion.pdf">Abrir el PDF de ejemplo</a></div>
+<p class="after">Primero te muestra un resumen. Respondes <b>ok</b>, te llega el PDF y tú se lo reenvías a tu cliente.</p></div>
+</div></section>
 
-<section class="dots">
-  <div class="wrap">
-    <h2>Del "son como 350 lucas" a un PDF que cierra trabajos</h2>
-    <div class="ba">
-      <div class="side">
-        <span class="badge">Antes</span>
-        <div class="wa">
-          <div class="msg me">hola, son como 350 lucas con todo</div>
-          <div class="msg bot">¿Eso incluye materiales? ¿Con IVA? ¿Me lo puedes mandar formal?</div>
-          <div class="msg me">déjame ver y te aviso…</div>
-        </div>
-        <p style="margin:14px 0 0">Un número suelto genera dudas, y mientras respondes, el cliente le pregunta a otro maestro.</p>
-      </div>
-      <div class="side after">
-        <span class="badge">Con Chaz</span>
-        <div class="paper">
-          <div class="hd"><div><b>Climatización Ejemplo SpA</b><br><span style="opacity:.7">RUT 76.123.456-0 · Ñuñoa</span></div><div style="text-align:right"><b>COTIZACIÓN</b><br>COT-2026-0001</div></div>
-          <table>
-            <tr><td>Instalación equipo split muro 12.000 BTU</td><td>$180.000</td></tr>
-            <tr><td>Cañería de cobre con aislación (3,5 ml)</td><td>$45.465</td></tr>
-            <tr><td>Soporte metálico para unidad condensadora</td><td>$25.000</td></tr>
-            <tr><td>Perforación de muro y canalización (2 hr)</td><td>$50.000</td></tr>
-          </table>
-          <table class="sum"><tr><td>Neto</td><td>$300.465</td></tr><tr><td>IVA 19%</td><td>$57.088</td></tr><tr><td>Total</td><td>$357.553</td></tr></table>
-          <div class="ft">Válida por 15 días · Incluye prueba de funcionamiento.</div>
-        </div>
-        <p style="margin:14px 0 0">Todo detallado, con tus datos y los de transferencia. <a class="link" href="ejemplo-cotizacion.pdf">Ver el PDF de ejemplo</a></p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="talk"><div class="wrap">
+<h2>Le hablas como a un ayudante</h2>
+<p class="sub">Sin formularios ni planillas. Sirve para climatización, gasfitería, electricidad, remodelación, muebles y más.</p>
+<div class="row"><div><h3>Si falta un precio, te pregunta</h3><p>Chaz nunca inventa un monto. Lo que no dijiste, te lo pide.</p></div>
+<div class="chat"><div class="m bot">¿Cuánto cobras por «Soporte metálico» (cada uno)?</div><div class="m me">25 lucas</div></div></div>
+<div class="row"><div><h3>Si cambias de idea, lo corrige</h3><p>Se lo dices con tus palabras y las cuentas se hacen de nuevo.</p></div>
+<div class="chat"><div class="m me">el soporte son 30 lucas, y ponle 50% de anticipo</div><div class="m bot"><dl><dt>Neto</dt><dd>$305.465</dd><dt>IVA 19%</dt><dd>$58.038</dd><dt class="s">Total</dt><dd class="s">$363.503</dd></dl>Nota: 50% de anticipo. ¿Está bien?</div></div></div>
+<div class="row"><div><h3>Si no te acuerdas cuánto vale, lo busca</h3><p>Revisa tiendas chilenas y te muestra el producto y el precio. Tú decides si lo usas.</p></div>
+<div class="chat"><div class="m me">búscame el precio del soporte</div><div class="m bot"><span class="st">Ferretería Ejemplo</span><b>Soporte para condensadora split</b><br>$18.990 con IVA<span class="go">Ver acá</span></div><div class="m bot">¿Uso este precio? Responde <b>ok</b>, o dime el tuyo.</div></div></div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <h2>Hecho para la pega real</h2>
-    <div class="feats">
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M40 6h16v12H40z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="m74 22 8 8" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="54" r="34" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><circle cx="48" cy="54" r="23" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M48 54V31a23 23 0 0 1 23 23Z" fill="#E63B33" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg><div><h3>Cotizas en el momento</h3><p>Sales de la visita, mandas el audio y el cliente tiene tu cotización antes de llamar a otro.</p></div></div>
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><rect x="18" y="6" width="60" height="84" rx="8" fill="#6FC3F0" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M28 17h40v18H28z" fill="#E8F7D2" stroke="#111" stroke-width="5" stroke-linejoin="round"/><g fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"><path d="M28 45h10v9H28zM43 45h10v9H43zM28 60h10v9H28zM43 60h10v9H43zM28 75h25v7H28z"/></g><path d="M58 45h10v37H58z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg><div><h3>Las cuentas cuadran</h3><p>Neto, IVA 19% y total siempre bien sumados. Si no cobras IVA, sale solo el total.</p></div></div>
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M14 80h68v10H14z" fill="#8A5A2B" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M22 62h52v18H22z" fill="#E63B33" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M38 62c2-12-8-18-8-32a18 18 0 0 1 36 0c0 14-10 20-8 32Z" fill="#C9823F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M37 28c2-5 6-7 10-7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Nada sale sin tu ok</h3><p>Chaz nunca inventa precios: si falta uno, te pregunta. Tú revisas antes del PDF.</p></div></div>
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M8 44 44 8h34v34L42 78Z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><circle cx="64" cy="22" r="6" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M64 22C74 8 88 10 90 24" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="38" y="60" font-family="Nunito,sans-serif" font-weight="900" font-size="34" text-anchor="middle" transform="rotate(-45 38 50)" fill="#111">$</text></svg><div><h3>Precios de materiales</h3><p>¿No te acuerdas cuánto vale una pieza? Chaz la busca en tiendas chilenas y tú decides si usas ese precio.</p></div></div>
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M10 10h58v24H10z" fill="#E63B33" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M68 22h16v20H44v12" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 54h16v36H36z" fill="#6FC3F0" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M20 10v13M32 10v8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Con tu logo</h3><p>Mándale tu logo y tus PDF salen con tu marca y tus colores.</p></div></div>
-      <div class="feat"><svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><path d="M28 44V30a20 20 0 0 1 40 0v14" fill="none" stroke="#111" stroke-width="15"/><path d="M28 44V30a20 20 0 0 1 40 0v14" fill="none" stroke="#C5CEDB" stroke-width="6"/><path d="M14 42h68v46H14z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><circle cx="48" cy="61" r="7" fill="#111"/><path d="M48 62v13" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Tus clientes son tuyos</h3><p>Chaz nunca le escribe a tus clientes. El PDF lo reenvías tú, cuando quieras.</p></div></div>
-    </div>
-    <div class="trades" aria-label="Rubros"><span>Climatización</span><span>Gasfitería</span><span>Electricidad</span><span>Remodelación</span><span>Muebles</span><span>Detailing</span><span>Y más</span></div>
-  </div>
-</section>
+<section class="price" id="precio"><div class="wrap pg">
+<div><h2>Un solo precio</h2><p class="amt">$9.990<span>/mes</span></p><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Hacer mis 5 cotizaciones gratis</a></div>
+<ul><li><b>Primero lo pruebas</b>5 cotizaciones o 14 días, lo que se cumpla primero. Sin tarjeta.</li>
+<li><b>Sin contrato ni cobro automático</b>Pagas por Mercado Pago el mes que lo uses. Se activa al tiro.</li>
+<li><b>Garantía de 30 días</b>Si el primer mes pagado no te sirve, te devolvemos la plata.</li>
+<li><b>Precio de lanzamiento</b>Los primeros 20 clientes se quedan con $9.990 para siempre.</li></ul>
+</div></section>
 
-<section class="price-sec dots" id="precio">
-  <div class="wrap">
-    <h2 style="text-align:center">Un precio, sin letra chica</h2>
-    <div class="price">
-      <span class="burst">¡5 gratis!</span>
-      <p class="amt">$9.990 <small>al mes</small></p>
-      <ul>
-        <li>Pruébalo gratis: 5 cotizaciones o 14 días, lo que se cumpla primero. Sin tarjeta.</li>
-        <li>Pagas con un link de Mercado Pago: débito, crédito o transferencia. Se activa al tiro.</li>
-        <li>Sin contrato ni cobro automático: si no te sirve, no pagas nada.</li>
-        <li>Precio de lanzamiento: los primeros 20 clientes se quedan con $9.990 al mes para siempre.</li>
-        <li>Garantía: si el primer mes pagado no te sirve, te devolvemos la plata dentro de esos 30 días.</li>
-      </ul>
-      <a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Empezar gratis en WhatsApp</a>
-    </div>
-  </div>
-</section>
+<section id="preguntas"><div class="wrap fg2"><h2>Lo que nos preguntan</h2><div>
+<details><summary>¿Tengo que instalar algo?</summary><p>No. Chaz funciona en tu WhatsApp, como cualquier contacto. Si prefieres, también puedes usarlo desde el navegador en <a href="https://chat.chaz.cl">chat.chaz.cl</a>.</p></details>
+<details><summary>¿Y si Chaz entiende mal un precio?</summary><p>Antes de cada PDF te muestra un resumen con todo lo que entendió. Si algo está mal, se lo dices con tus palabras ("el soporte son 30 lucas") y lo corrige. El PDF sale recién cuando respondes <b>ok</b>.</p></details>
+<details><summary>¿Chaz le escribe a mis clientes?</summary><p>Nunca. Chaz solo te responde a ti. Tú reenvías el PDF a quien quieras.</p></details>
+<details><summary>No cobro IVA, ¿me sirve?</summary><p>Sí. Al registrarte te pregunta si cobras IVA. Si no, la cotización muestra solo el total, sin palabras de impuestos.</p></details>
+<details><summary>¿Puedo poner mi logo?</summary><p>Sí. Escríbele <b>mi logo</b> a Chaz y mándale la imagen. Te muestra cómo queda antes de guardarlo, y tus PDF salen con tus colores.</p></details>
+<details><summary>¿Cómo pago y cómo cancelo?</summary><p>Cuando terminan tus cotizaciones gratis, Chaz te manda un link de Mercado Pago para pagar el mes con débito, crédito o transferencia. No hay cobro automático: si no pagas el mes siguiente, simplemente se pausa. Tus datos y cotizaciones quedan guardados.</p></details>
+<details><summary>¿Qué pasa con mis datos?</summary><p>Los usamos solo para hacer tus cotizaciones. No los vendemos ni los usamos para publicidad. Los detalles están en la <a href="privacidad.html">política de privacidad</a>.</p></details>
+</div></div></section>
 
-<section>
-  <div class="wrap faq">
-    <h2>Lo que nos preguntan</h2>
-    <details><summary>¿Tengo que instalar algo?</summary><p>No. Chaz funciona en tu WhatsApp, como cualquier contacto. Si prefieres, también puedes usarlo desde el navegador en <a class="link" href="https://chat.chaz.cl">chat.chaz.cl</a>.</p></details>
-    <details><summary>¿Y si Chaz entiende mal un precio?</summary><p>Antes de cada PDF te muestra un resumen con todo lo que entendió. Si algo está mal, se lo dices con tus palabras ("el soporte son 30 lucas") y lo corrige. El PDF sale solo cuando respondes <b>ok</b>.</p></details>
-    <details><summary>¿Chaz le escribe a mis clientes?</summary><p>Nunca. Chaz solo te responde a ti. Tú reenvías el PDF a quien quieras.</p></details>
-    <details><summary>No cobro IVA, ¿me sirve?</summary><p>Sí. Al registrarte te pregunta si cobras IVA. Si no, la cotización muestra solo el total, sin palabras de impuestos.</p></details>
-    <details><summary>¿Puedo poner mi logo?</summary><p>Sí. Escríbele <b>mi logo</b> a Chaz y mándale la imagen. Te muestra cómo queda antes de guardarlo, y tus PDF salen con tus colores.</p></details>
-    <details><summary>¿Cómo pago y cómo cancelo?</summary><p>Cuando terminan tus cotizaciones gratis, Chaz te manda un link de Mercado Pago para pagar el mes con débito, crédito o transferencia. No hay cobro automático: si no pagas el mes siguiente, simplemente se pausa. Tus datos y cotizaciones quedan guardados.</p></details>
-    <details><summary>¿Qué pasa con mis datos?</summary><p>Los usamos solo para hacer tus cotizaciones. No los vendemos ni los usamos para publicidad. Los detalles están en la <a class="link" href="privacidad.html">política de privacidad</a>.</p></details>
-  </div>
-</section>
-
-<section class="final dots">
-  <div class="wrap">
-    <svg class="mascot2" viewBox="-6 -10 380 270" aria-hidden="true"><use href="#chaz-fly"/></svg>
-    <h2>Tu próxima cotización, en un audio</h2>
-    <p class="sub">Pruébalo con un trabajo real. Las primeras 5 son gratis.</p>
-    <a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a>
-  </div>
-</section>
+<section class="end"><div class="wrap eg"><div class="tx"><h2>Prueba con un trabajo de hoy</h2><p class="sub">La primera vez te hace 5 preguntas cortas. Después, mandas el audio y listo.</p><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a></div>
+<img src="img/hola.webp" width="900" height="900" loading="lazy" alt=""></div></section>
 </main>
-
 <footer><div class="wrap">Chaz es un servicio de Juan Agustin Melo San Carlos · Pudahuel, Chile · +56 9 4511 7127 · juan1harry@gmail.com · <a href="privacidad.html">Política de privacidad</a></div></footer>
-
-<div class="sticky"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a></div>
+<div class="sticky off"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a></div>
 <script>
-(function(){var p=document.querySelectorAll('.comic .c,.comic .d'),on=function(e){e.classList.add('on')};
-if(!('IntersectionObserver' in window)){p.forEach(on);return}
-var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){on(e.target);o.unobserve(e.target)}})},{threshold:.35});p.forEach(function(e){o.observe(e)});
-var s=document.querySelector('.sticky');new IntersectionObserver(function(es){s.classList.toggle('off',es[0].isIntersecting)}).observe(document.querySelector('.hero .btn'))})();
+(function(){var $=function(s){return document.querySelector(s)},io='IntersectionObserver' in window;if(!io)return;
+var st=$('.sticky'),vis=new Set(),bo=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.isIntersecting?'add':'delete'](e.target)});st.classList.toggle('off',vis.size>0)});
+document.querySelectorAll('.hero .btn,.price .btn,.end .btn').forEach(function(b){bo.observe(b)});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var d=$('#demo'),w=d.querySelectorAll('.words span'),fg=$('#fg'),ag=$('.again'),T=[],at=function(ms,f){T.push(setTimeout(f,ms))},STEP=950;
+function reset(){T.forEach(clearTimeout);T=[];d.className='demo pre';w.forEach(function(s){s.classList.remove('on')});fg.style.transition='none';fg.setAttribute('width',0);fg.style.width='0px'}
+function play(){reset();void d.offsetWidth;ag.hidden=false;ag.style.opacity=.35;fg.style.transition='width '+(STEP*4)+'ms linear';fg.style.width='200px';
+w.forEach(function(s,i){at(i*STEP+80,function(){s.classList.add('on')})});
+at(STEP*4+150,function(){d.classList.add('pop')});at(STEP*4+620,function(){d.classList.add('show')});at(STEP*4+1500,function(){d.className='demo';ag.style.opacity=1})}
+reset();var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();play()}},{threshold:.4});o.observe($('.say'));ag.addEventListener('click',play)})();
 </script>
 </body></html>
