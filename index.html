@@ -4,186 +4,302 @@
 <meta name="description" content="Para maestros y técnicos en Chile: cuéntale el trabajo a Chaz por WhatsApp y te devuelve la cotización en PDF con tu nombre, tu RUT y el neto, IVA y total bien calculados. 5 cotizaciones gratis.">
 <meta property="og:title" content="Chaz · Manda un audio y recibe la cotización en PDF">
 <meta property="og:description" content="Cotizaciones en PDF desde WhatsApp, en un minuto. 5 gratis, sin tarjeta y sin instalar nada.">
-<meta property="og:url" content="https://chaz.cl"><meta name="theme-color" content="#0b6e4f">
+<meta property="og:url" content="https://chaz.cl"><meta name="theme-color" content="#FFD23F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M20 38h80a14 14 0 0 1 14 14v36a14 14 0 0 1-14 14H48l-20 14 4-14H20A14 14 0 0 1 6 88V52a14 14 0 0 1 14-14z' fill='%23FFD23F' stroke='%23111' stroke-width='7'/%3E%3Cellipse cx='46' cy='68' rx='7' ry='9' fill='%23111'/%3E%3Cellipse cx='74' cy='68' rx='7' ry='9' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0b6e4f;--g2:#095c42;--ink:#1f2933;--mute:#5f6b7a;--line:#e4e7eb;--soft:#f3f7f5;--wa:#25d366}
+:root{--y:#FFD23F;--n:#1B2A4A;--g:#25D366;--k:#111;--cream:#FFF8E7;--pink:#FF8FA3;--sky:#8FD3FF;--b:3px solid var(--k);--sh:6px 6px 0 var(--k);--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;font-size:17px;padding-bottom:84px}
-a{color:var(--g)}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;max-width:1040px;margin:0 auto}
-.logo{font-weight:800;font-size:1.35rem;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.logo span{color:var(--g)}
-.top a.small{font-weight:600;text-decoration:none;font-size:.95rem}
-.hero{display:grid;gap:36px;align-items:center;padding:18px 0 44px}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--g2);font-weight:600;font-size:.85rem;padding:.3em .8em;border-radius:99px}
-h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;letter-spacing:-.03em;margin:.45em 0 .35em}
-.lead{font-size:1.12rem;color:#3e4c59;margin:0 0 1.3em}
-.cta{display:inline-flex;align-items:center;gap:.55em;background:var(--g);color:#fff;font-weight:700;font-size:1.05rem;padding:.85em 1.35em;border-radius:12px;text-decoration:none;box-shadow:0 6px 18px rgba(11,110,79,.25)}
-.cta:hover{background:var(--g2)}.cta svg{width:22px;height:22px;flex:none}
-.micro{color:var(--mute);font-size:.92rem;margin:.8em 0 0}.micro b{color:var(--ink)}
-.alt{font-size:.9rem;color:var(--mute);margin-top:.4em}
-/* phone mock */
-.phone{max-width:360px;margin:0 auto;background:#e9e2d8;border-radius:28px;padding:14px 12px 18px;box-shadow:0 18px 50px rgba(31,41,51,.18);border:8px solid #1f2933}
-.bar{display:flex;align-items:center;gap:10px;background:var(--g2);color:#fff;margin:-14px -12px 12px;padding:12px 14px;border-radius:20px 20px 0 0;font-weight:600;font-size:.95rem}
-.bar i{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--g);display:grid;place-items:center;font-style:normal;font-weight:800}
-.bar small{display:block;font-weight:400;opacity:.8;font-size:.75rem}
-.msg{max-width:86%;padding:8px 10px;border-radius:10px;margin:6px 0;font-size:.86rem;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08)}
-.me{background:#d9fdd3;margin-left:auto;border-top-right-radius:2px}.bot{background:#fff;border-top-left-radius:2px}
-.audio{display:flex;align-items:center;gap:8px}.audio .play{width:0;height:0;border-left:11px solid #54656f;border-top:7px solid transparent;border-bottom:7px solid transparent}
-.wave{flex:1;height:18px;background:repeating-linear-gradient(90deg,#8696a0 0 2px,transparent 2px 5px);border-radius:3px;opacity:.7}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;color:var(--k);background:var(--cream);line-height:1.55;font-size:17px;padding-bottom:88px}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.dots{background-image:radial-gradient(rgba(27,42,74,.16) 1.3px,transparent 1.5px);background-size:14px 14px}
+h1,h2,.comic{font-family:Bangers,Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.03em;line-height:.98;margin:0}
+h1{font-size:clamp(3rem,9vw,5.2rem)}h2{font-size:clamp(2.3rem,7vw,3.8rem);margin-bottom:.35em}
+h3{font-weight:900;font-size:1.12rem;margin:0 0 .25em}
+p{margin:0 0 1em}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;background:var(--g);color:var(--k);font-weight:900;font-size:1.08rem;padding:.85em 1.3em;border:var(--b);border-radius:var(--r);box-shadow:var(--sh);text-decoration:none;transition:transform .12s,box-shadow .12s;min-height:52px}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--k)}.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--k)}
+.btn svg{width:24px;height:24px;flex:none}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--n);outline-offset:3px}
+.link{font-weight:900;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:var(--y)}
+.link:hover{text-decoration-color:var(--g)}
+/* header */
+header.top{border-bottom:var(--b);background:var(--y)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:Bangers,Impact,sans-serif;font-size:2rem;letter-spacing:.04em}
+.logo svg{width:44px;height:44px}
+.top nav a{font-weight:900;text-decoration:none;padding:.45em .8em;border:var(--b);border-radius:10px;background:#fff;box-shadow:3px 3px 0 var(--k);display:inline-block;min-height:44px;line-height:1.6}
+.top nav a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--k)}
+/* hero */
+.hero{background:var(--y);border-bottom:var(--b);overflow:hidden}
+.hero .wrap{display:grid;gap:34px;align-items:center;padding-top:34px;padding-bottom:56px}
+.tag{display:inline-block;background:#fff;border:var(--b);border-radius:99px;padding:.3em .9em;font-weight:900;font-size:.9rem;box-shadow:3px 3px 0 var(--k)}
+.hero h1{margin:.3em 0 .25em}.hero h1 .hl{color:#fff;-webkit-text-stroke:3px var(--k);paint-order:stroke fill;text-shadow:5px 5px 0 var(--k)}
+.hero .lead{font-size:1.15rem;max-width:34em;font-weight:700}
+.micro{font-size:.95rem;margin-top:1em;font-weight:800}.micro span{white-space:nowrap}
+.alt{font-size:.92rem;margin-top:.5em}
+.stage{position:relative;max-width:380px;margin:0 auto 40px;width:100%}
+.sticker{position:absolute;z-index:3;font-family:Bangers,Impact,sans-serif;letter-spacing:.04em;font-size:1.35rem;line-height:1;padding:.45em .7em;border:var(--b);border-radius:12px;box-shadow:4px 4px 0 var(--k);background:var(--pink)}
+.s1{top:-14px;right:-6px;transform:rotate(6deg)}.s2{bottom:-26px;left:-8px;transform:rotate(-7deg);background:var(--sky)}
+.mascot{position:absolute;z-index:4;width:96px;right:-14px;bottom:-62px;filter:drop-shadow(4px 4px 0 var(--k))}
+.mascot .eye{transform-origin:center;transform-box:fill-box;animation:blink 4.2s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+/* phone */
+.phone{background:#E8DFD3;border:var(--b);border-radius:26px;box-shadow:10px 10px 0 var(--k);overflow:hidden}
+.bar{display:flex;align-items:center;gap:10px;background:var(--n);color:#fff;padding:12px 14px;font-weight:800;border-bottom:var(--b)}
+.bar svg{width:34px;height:34px;flex:none}.bar small{display:block;font-weight:600;opacity:.8;font-size:.75rem}
+.chat{padding:12px}
+.msg{max-width:88%;padding:8px 10px;border:2px solid var(--k);border-radius:12px;margin:8px 0;font-size:.86rem;line-height:1.38;font-weight:700;background:#fff}
+.me{background:#D9FDD3;margin-left:auto;border-top-right-radius:3px}.bot{border-top-left-radius:3px}
+.audio{display:flex;align-items:center;gap:8px}.play{width:0;height:0;border-left:11px solid var(--k);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.wave{flex:1;height:18px;background:repeating-linear-gradient(90deg,var(--k) 0 3px,transparent 3px 6px);opacity:.55;border-radius:3px}
 .msg table{width:100%;border-collapse:collapse;font-size:.8rem;margin:4px 0}.msg td{padding:1px 0}.msg td:last-child{text-align:right;white-space:nowrap}
-.msg .tot td{font-weight:700;border-top:1px solid var(--line);padding-top:3px}
-.pdf{display:flex;align-items:center;gap:10px}.pdf b{display:grid;place-items:center;width:34px;height:40px;background:#e5484d;color:#fff;border-radius:4px;font-size:.7rem}
-.pdf small{display:block;color:var(--mute)}
-section{padding:52px 0}section.soft{background:var(--soft)}
-h2{font-size:clamp(1.5rem,4vw,2.05rem);letter-spacing:-.02em;line-height:1.2;margin:0 0 .6em}
-.steps{display:grid;gap:18px;counter-reset:s}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;margin-bottom:10px}
-.step h3,.card h3{margin:0 0 .3em;font-size:1.08rem}.step p,.card p{margin:0;color:#3e4c59;font-size:.97rem}
-.cards{display:grid;gap:16px}.card{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
-.card .ic{font-size:1.5rem;margin-bottom:6px}
-.trades{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.trades span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:.35em .9em;font-size:.93rem}
-.sample{display:grid;gap:24px;align-items:center}
-.paper{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 10px 30px rgba(31,41,51,.08);font-size:.88rem}
-.paper .hd{display:flex;justify-content:space-between;border-bottom:3px solid var(--g);padding-bottom:8px;margin-bottom:10px}
-.paper table{width:100%;border-collapse:collapse}.paper th{text-align:left;font-size:.75rem;color:var(--mute);border-bottom:1px solid var(--line);padding:4px 0}
-.paper td{padding:5px 0;border-bottom:1px solid #f0f2f4}.paper td:last-child,.paper th:last-child{text-align:right}
-.paper .sum{margin-left:auto;width:60%;margin-top:8px}.paper .sum td{border:0;padding:2px 0}.paper .sum tr:last-child td{font-weight:800;font-size:1rem;border-top:2px solid var(--ink);padding-top:5px}
-.paper .ft{margin-top:12px;color:var(--mute);font-size:.75rem}
-.price{max-width:520px;margin:0 auto;background:#fff;border:2px solid var(--g);border-radius:20px;padding:26px;text-align:center}
-.price .amt{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;margin:.1em 0 0}.price .amt small{font-size:1rem;font-weight:600;color:var(--mute)}
-.price ul{text-align:left;padding-left:1.2em;margin:16px 0 22px}.price li{margin:.45em 0}
-.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary:after{content:"+";color:var(--g);font-weight:800;font-size:1.2rem;line-height:1}.faq details[open] summary:after{content:"–"}
-.faq p{margin:.6em 0 0;color:#3e4c59}
-.final{text-align:center}
-footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:.9rem}
-.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:9}
-.sticky .cta{width:100%;max-width:420px;justify-content:center;box-shadow:none}
-@media(min-width:820px){body{padding-bottom:0}.sticky{display:none}.hero{grid-template-columns:1.1fr .9fr;padding:30px 0 64px}
-.steps{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:repeat(3,1fr)}.sample{grid-template-columns:1fr 1fr}}
+.msg .tot td{font-weight:900;border-top:2px solid var(--k);padding-top:3px}
+.pdf{display:flex;align-items:center;gap:10px}.pdf b{display:grid;place-items:center;width:34px;height:42px;background:#E5484D;color:#fff;border:2px solid var(--k);border-radius:5px;font-size:.7rem}
+.pdf small{display:block;font-weight:600;opacity:.7}
+/* entrance */
+.pop{animation:pop .55s cubic-bezier(.2,1.4,.4,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}.d5{animation-delay:.6s}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}}
+.sticker.pop{animation-name:popr}@keyframes popr{from{opacity:0;transform:scale(.4) rotate(-20deg)}}
+/* sections */
+section{padding:64px 0;border-bottom:var(--b)}
+.kicker{display:inline-block;font-weight:900;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;background:var(--n);color:#fff;padding:.25em .7em;border-radius:6px;margin-bottom:12px}
+.sub{font-size:1.1rem;max-width:36em;font-weight:700}
+/* strip */
+.strip{display:grid;gap:18px;margin-top:26px}
+.panel{background:#fff;border:var(--b);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.panel:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--k)}
+.scene{border-bottom:var(--b);position:relative;display:flex;flex-direction:column;padding:12px 12px 0}
+.scene svg{width:100%;height:118px;margin-top:6px}
+.say{position:relative;background:#fff;border:var(--b);border-radius:14px;padding:.45em .7em;font-weight:900;font-size:.95rem;line-height:1.25}
+.say:after{content:"";position:absolute;left:28px;bottom:-14px;border:7px solid transparent;border-top-color:var(--k)}
+.panel .txt{padding:16px 18px}.panel .n{font-family:Bangers,Impact,sans-serif;font-size:1.6rem;letter-spacing:.04em;color:var(--n)}
+/* before/after */
+.ba{display:grid;gap:22px;margin-top:26px;align-items:stretch}
+.side{border:var(--b);border-radius:var(--r);box-shadow:var(--sh);padding:20px;background:#fff;position:relative}
+.side .badge{position:absolute;top:-16px;left:18px;font-family:Bangers,Impact,sans-serif;font-size:1.3rem;letter-spacing:.05em;padding:.15em .6em;border:var(--b);border-radius:8px;background:var(--pink)}
+.side.after .badge{background:var(--g)}
+.wa{background:#E8DFD3;border:2px solid var(--k);border-radius:12px;padding:12px;margin-top:10px}
+.wa .msg{max-width:92%}
+.paper{border:2px solid var(--k);border-radius:10px;padding:14px;font-size:.84rem;margin-top:10px;background:#fff}
+.paper .hd{display:flex;justify-content:space-between;gap:10px;border-bottom:4px solid var(--n);padding-bottom:8px;margin-bottom:8px}
+.paper table{width:100%;border-collapse:collapse}.paper td{padding:4px 0;border-bottom:1px solid #e6e6e6}.paper td:last-child{text-align:right;white-space:nowrap;padding-left:8px}
+.paper .sum{margin-left:auto;width:62%;margin-top:6px}.paper .sum td{border:0;padding:1px 0}.paper .sum tr:last-child td{font-weight:900;font-size:1rem;border-top:2px solid var(--k);padding-top:4px}
+.paper .ft{margin-top:8px;font-size:.74rem;opacity:.7}
+/* features */
+.grid{display:grid;gap:18px;margin-top:26px}
+.card{border:var(--b);border-radius:var(--r);box-shadow:var(--sh);padding:20px;background:#fff;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--k)}
+.card .ic{display:grid;place-items:center;width:52px;height:52px;border:var(--b);border-radius:12px;font-size:1.6rem;margin-bottom:12px;box-shadow:3px 3px 0 var(--k)}
+.card p{margin:0;font-weight:600}
+.c1 .ic{background:var(--y)}.c2 .ic{background:var(--sky)}.c3 .ic{background:var(--g)}.c4 .ic{background:var(--pink)}.c5 .ic{background:var(--y)}.c6 .ic{background:var(--sky)}
+.trades{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.trades span{background:var(--y);border:var(--b);border-radius:99px;padding:.35em 1em;font-weight:900;box-shadow:3px 3px 0 var(--k)}
+.trades span:nth-child(even){background:#fff}
+/* price */
+.price-sec{background:var(--n);color:#fff}
+.price-sec h2{color:var(--y);text-shadow:4px 4px 0 var(--k)}
+.price{max-width:560px;margin:26px auto 0;background:#fff;color:var(--k);border:var(--b);border-radius:20px;box-shadow:10px 10px 0 var(--k);padding:28px;position:relative}
+.price .amt{font-family:Bangers,Impact,sans-serif;font-size:4.2rem;line-height:1;letter-spacing:.02em;margin:.1em 0}.price .amt small{font-family:Nunito,sans-serif;font-size:1.1rem;font-weight:900}
+.price ul{list-style:none;padding:0;margin:16px 0 24px}.price li{padding-left:34px;position:relative;margin:.65em 0;font-weight:700}
+.price li:before{content:"✓";position:absolute;left:0;top:-1px;width:24px;height:24px;display:grid;place-items:center;background:var(--g);border:2px solid var(--k);border-radius:6px;font-weight:900;font-size:.85rem}
+.price .burst{position:absolute;top:-24px;right:-10px;transform:rotate(8deg);background:var(--pink);border:var(--b);border-radius:12px;padding:.4em .7em;font-family:Bangers,Impact,sans-serif;font-size:1.3rem;letter-spacing:.04em;box-shadow:4px 4px 0 var(--k)}
+.price .btn{width:100%}
+/* faq */
+.faq{max-width:780px}
+.faq details{background:#fff;border:var(--b);border-radius:var(--r);box-shadow:4px 4px 0 var(--k);margin:14px 0;padding:0 18px}
+.faq summary{font-weight:900;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:12px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--k);border-radius:8px;background:var(--y);font-size:1.2rem;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin:0 0 16px;font-weight:600}
+/* final */
+.final{background:var(--y);text-align:center}
+.final .mascot2{width:120px;margin:0 auto 10px;display:block;filter:drop-shadow(4px 4px 0 var(--k))}
+.final .sub{margin:0 auto 1.4em}
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:#fff;border:var(--b);border-radius:8px;padding:.4em .8em;font-weight:900}.skip:focus{left:12px}
+footer{padding:28px 0;font-size:.9rem;font-weight:700}
+footer a{font-weight:900}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:var(--b);display:flex;justify-content:center;z-index:9}
+.sticky .btn{width:100%;max-width:440px;box-shadow:4px 4px 0 var(--k)}
+@media(min-width:840px){body{padding-bottom:0}.sticky{display:none}
+.hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:56px;padding-bottom:84px}
+.strip,.grid{grid-template-columns:repeat(3,1fr)}.ba{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 
-<header class="top"><a class="logo" href="https://chaz.cl">cha<span>z</span></a><a class="small" href="#precio">Precio</a></header>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-<main>
-<div class="wrap hero">
-  <div>
-    <span class="eyebrow">Para maestros y técnicos en Chile</span>
-    <h1>Manda un audio.<br>Recibe la cotización en PDF.</h1>
-    <p class="lead">Cuéntale el trabajo a Chaz por WhatsApp, como se lo contarías a un ayudante. En un minuto tienes una cotización con tu nombre, tu RUT y el neto, IVA y total bien calculados, lista para reenviarle a tu cliente.</p>
-    <a class="cta" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Probar gratis en WhatsApp</a>
-    <p class="micro"><b>5 cotizaciones gratis</b> · sin tarjeta · sin instalar nada</p>
-    <p class="alt">¿No tienes WhatsApp en este equipo? <a href="https://chat.chaz.cl">Pruébalo en la web</a>.</p>
-  </div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="https://chaz.cl" aria-label="Chaz, inicio">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 38h80a14 14 0 0 1 14 14v36a14 14 0 0 1-14 14H48l-20 14 4-14H20A14 14 0 0 1 6 88V52a14 14 0 0 1 14-14z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/><ellipse cx="46" cy="68" rx="7" ry="9" fill="#111"/><ellipse cx="74" cy="68" rx="7" ry="9" fill="#111"/><path d="M48 84q12 9 24 0" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>
+    Chaz</a>
+  <nav><a href="#precio">Precio</a></nav>
+</div></header>
 
-  <div class="phone" aria-label="Ejemplo de conversación con Chaz">
-    <div class="bar"><i>C</i><div>Chaz<small>en línea</small></div></div>
-    <div class="msg me"><div class="audio"><span class="play"></span><span class="wave"></span><span>0:38</span></div></div>
-    <div class="msg bot">Entendí esto para <b>Cliente Ejemplo</b> (Ñuñoa):
-      <table>
-        <tr><td>Instalación split 12.000 BTU</td><td>$180.000</td></tr>
-        <tr><td>Cañería de cobre 3,5 ml</td><td>$45.465</td></tr>
-        <tr><td>Soporte condensadora</td><td>$25.000</td></tr>
-        <tr><td>Perforación muro 2 hr</td><td>$50.000</td></tr>
-        <tr><td>Neto</td><td>$300.465</td></tr>
-        <tr><td>IVA 19%</td><td>$57.088</td></tr>
-        <tr class="tot"><td>Total</td><td>$357.553</td></tr>
-      </table>
-      ¿Está bien? Responde <b>ok</b> o dime qué cambio.</div>
-    <div class="msg me">ok 👍</div>
-    <div class="msg bot"><div class="pdf"><b>PDF</b><div>Cotizacion-COT-2026-0001.pdf<small>1 página · lista para reenviar</small></div></div></div>
+<main id="main">
+<div class="hero dots">
+  <div class="wrap">
+    <div>
+      <span class="tag pop">Para maestros y técnicos en Chile</span>
+      <h1 class="pop d1">Manda un audio.<br><span class="hl">Recibe la cotización.</span></h1>
+      <p class="lead pop d2">Cuéntale el trabajo a Chaz por WhatsApp, como se lo contarías a un ayudante. En un minuto tienes un PDF con tu nombre, tu RUT y el neto, IVA y total bien calculados, listo para mandarle a tu cliente.</p>
+      <div class="pop d3"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Probar gratis en WhatsApp</a></div>
+      <p class="micro pop d4"><span>✅ 5 cotizaciones gratis</span> · <span>sin tarjeta</span> · <span>sin instalar nada</span></p>
+      <p class="alt pop d4">¿No tienes WhatsApp en este equipo? <a class="link" href="https://chat.chaz.cl">Pruébalo en la web</a></p>
+    </div>
+
+    <div class="stage">
+      <span class="sticker s1 pop d4">¡Sin app!</span>
+      <span class="sticker s2 pop d5">1 minuto</span>
+      <div class="phone pop d2" aria-label="Ejemplo de conversación con Chaz">
+        <div class="bar"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 38h80a14 14 0 0 1 14 14v36a14 14 0 0 1-14 14H48l-20 14 4-14H20A14 14 0 0 1 6 88V52a14 14 0 0 1 14-14z" fill="#FFD23F" stroke="#111" stroke-width="6"/><ellipse cx="46" cy="68" rx="7" ry="9" fill="#111"/><ellipse cx="74" cy="68" rx="7" ry="9" fill="#111"/></svg><div>Chaz<small>en línea</small></div></div>
+        <div class="chat">
+          <div class="msg me"><div class="audio"><span class="play"></span><span class="wave"></span><span>0:38</span></div></div>
+          <div class="msg bot">Entendí esto para <b>Cliente Ejemplo</b> (Ñuñoa):
+            <table>
+              <tr><td>Instalación split 12.000 BTU</td><td>$180.000</td></tr>
+              <tr><td>Cañería de cobre 3,5 ml</td><td>$45.465</td></tr>
+              <tr><td>Soporte condensadora</td><td>$25.000</td></tr>
+              <tr><td>Perforación muro 2 hr</td><td>$50.000</td></tr>
+              <tr><td>Neto</td><td>$300.465</td></tr>
+              <tr><td>IVA 19%</td><td>$57.088</td></tr>
+              <tr class="tot"><td>Total</td><td>$357.553</td></tr>
+            </table>
+            ¿Está bien? Responde <b>ok</b> o dime qué cambio.</div>
+          <div class="msg me">ok 👍</div>
+          <div class="msg bot"><div class="pdf"><b>PDF</b><div>Cotizacion-COT-2026-0001.pdf<small>lista para reenviar</small></div></div></div>
+        </div>
+      </div>
+      <svg class="mascot pop d5" viewBox="0 0 120 124" aria-hidden="true"><path d="M20 42h80a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14H48l-20 14 4-14H20A14 14 0 0 1 6 90V56a14 14 0 0 1 14-14z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M30 42a30 26 0 0 1 60 0z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><rect x="20" y="38" width="80" height="9" rx="4.5" fill="#FFD23F" stroke="#111" stroke-width="5"/><path d="M60 18v20" stroke="#111" stroke-width="4" stroke-linecap="round"/><ellipse class="eye" cx="46" cy="69" rx="7" ry="9" fill="#111"/><ellipse class="eye" cx="74" cy="69" rx="7" ry="9" fill="#111"/><circle cx="48.5" cy="65" r="2.4" fill="#fff"/><circle cx="76.5" cy="65" r="2.4" fill="#fff"/><circle cx="34" cy="82" r="5" fill="#FF8FA3"/><circle cx="86" cy="82" r="5" fill="#FF8FA3"/><path d="M50 85q10 8 20 0" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>
+    </div>
   </div>
 </div>
 
-<section class="soft">
+<section>
   <div class="wrap">
-    <h2>Así de simple</h2>
-    <div class="steps">
-      <div class="step"><h3>Le escribes a Chaz</h3><p>La primera vez responde 5 preguntas: nombre de tu negocio, RUT, rubro, comuna y si cobras IVA. Se hace una sola vez.</p></div>
-      <div class="step"><h3>Mandas un audio</h3><p>Desde la obra o el auto: "la instalación son 180 lucas, tres metros y medio de cañería a 12.990…". Como hablas tú.</p></div>
-      <div class="step"><h3>Revisas y dices ok</h3><p>Chaz te muestra lo que entendió. Si algo está mal, se lo dices. Con tu <b>ok</b> te llega el PDF y tú se lo reenvías a tu cliente.</p></div>
+    <span class="kicker">Cómo funciona</span>
+    <h2>Tres viñetas y listo</h2>
+    <div class="strip">
+      <div class="panel">
+        <div class="scene" style="background:var(--sky)">
+          <span class="say">"Maestro, ¿cuánto me sale el split instalado?"</span>
+          <svg viewBox="0 58 300 116" aria-hidden="true"><rect x="40" y="86" width="140" height="44" rx="8" fill="#fff" stroke="#111" stroke-width="4"/><path d="M52 118h116" stroke="#111" stroke-width="3"/><circle cx="235" cy="104" r="20" fill="#FFD23F" stroke="#111" stroke-width="4"/><path d="M211 170v-26a24 24 0 0 1 48 0v26" fill="#fff" stroke="#111" stroke-width="4"/></svg>
+        </div>
+        <div class="txt"><div class="n">1. Te piden precio</div><p>Estás en la visita, el cliente quiere la cotización y tú no tienes tiempo de sentarte en el computador.</p></div>
+      </div>
+      <div class="panel">
+        <div class="scene" style="background:var(--y)">
+          <span class="say">"La instalación son 180 lucas, tres metros y medio de cañería…"</span>
+          <svg viewBox="0 58 300 116" aria-hidden="true"><rect x="118" y="66" width="64" height="104" rx="10" fill="#fff" stroke="#111" stroke-width="4"/><circle cx="150" cy="118" r="18" fill="#25D366" stroke="#111" stroke-width="4"/><rect x="144" y="106" width="12" height="18" rx="6" fill="#111"/><path d="M84 110q-12 8 0 16M68 102q-22 16 0 32M216 110q12 8 0 16M232 102q22 16 0 32" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="txt"><div class="n">2. Mandas un audio</div><p>Le hablas a Chaz como hablas tú. La primera vez te pide 5 datos de tu negocio, una sola vez.</p></div>
+      </div>
+      <div class="panel">
+        <div class="scene" style="background:var(--g)">
+          <span class="say">"Aquí está tu cotización. ¿Está bien?" → ok 👍</span>
+          <svg viewBox="0 58 300 116" aria-hidden="true"><rect x="104" y="62" width="92" height="112" rx="6" fill="#fff" stroke="#111" stroke-width="4"/><rect x="116" y="74" width="68" height="10" fill="#1B2A4A"/><path d="M116 98h68M116 112h68M116 126h50M146 146h38" stroke="#111" stroke-width="3"/><circle cx="218" cy="80" r="16" fill="#FF8FA3" stroke="#111" stroke-width="4"/><path d="M211 80l5 5 9-10" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="txt"><div class="n">3. Revisas y dices ok</div><p>Chaz te muestra lo que entendió. Con tu <b>ok</b> te llega el PDF y tú se lo reenvías al cliente.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dots">
+  <div class="wrap">
+    <span class="kicker">La diferencia</span>
+    <h2>Del "son como 350 lucas" a un PDF que cierra trabajos</h2>
+    <div class="ba">
+      <div class="side">
+        <span class="badge">Antes</span>
+        <div class="wa">
+          <div class="msg me">hola, son como 350 lucas con todo 👍</div>
+          <div class="msg bot">¿Eso incluye materiales? ¿Con IVA? ¿Me lo puedes mandar formal?</div>
+          <div class="msg me">déjame ver y te aviso…</div>
+        </div>
+        <p style="margin:14px 0 0">Un número suelto genera dudas, y mientras respondes, el cliente le pregunta a otro maestro.</p>
+      </div>
+      <div class="side after">
+        <span class="badge">Con Chaz</span>
+        <div class="paper">
+          <div class="hd"><div><b>Climatización Ejemplo SpA</b><br><span style="opacity:.7">RUT 76.123.456-0 · Ñuñoa</span></div><div style="text-align:right"><b>COTIZACIÓN</b><br>COT-2026-0001</div></div>
+          <table>
+            <tr><td>Instalación equipo split muro 12.000 BTU</td><td>$180.000</td></tr>
+            <tr><td>Cañería de cobre con aislación (3,5 ml)</td><td>$45.465</td></tr>
+            <tr><td>Soporte metálico para unidad condensadora</td><td>$25.000</td></tr>
+            <tr><td>Perforación de muro y canalización (2 hr)</td><td>$50.000</td></tr>
+          </table>
+          <table class="sum"><tr><td>Neto</td><td>$300.465</td></tr><tr><td>IVA 19%</td><td>$57.088</td></tr><tr><td>Total</td><td>$357.553</td></tr></table>
+          <div class="ft">Válida por 15 días · Incluye prueba de funcionamiento.</div>
+        </div>
+        <p style="margin:14px 0 0">Todo detallado, con tus datos y los de transferencia. <a class="link" href="ejemplo-cotizacion.pdf">Ver el PDF de ejemplo</a></p>
+      </div>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="wrap sample">
-    <div>
-      <h2>Una cotización que se ve profesional</h2>
-      <p>Con tu nombre, RUT, datos de contacto, tus datos bancarios para la transferencia, la validez y las condiciones que tú digas ("50% de anticipo", "no incluye trabajos eléctricos"). Si mandas tu logo, va con tu logo y tus colores.</p>
-      <p>El cliente recibe un PDF ordenado en vez de un mensaje suelto con un número. Eso da confianza y ayuda a cerrar el trabajo.</p>
-      <p><a href="ejemplo-cotizacion.pdf">Ver un PDF de ejemplo →</a></p>
+  <div class="wrap">
+    <span class="kicker">Por qué Chaz</span>
+    <h2>Hecho para la pega real</h2>
+    <div class="grid">
+      <div class="card c1"><div class="ic">⏱️</div><h3>Cotizas en el momento</h3><p>Sales de la visita, mandas el audio y el cliente tiene tu cotización antes de llamar a otro.</p></div>
+      <div class="card c2"><div class="ic">🧮</div><h3>Las cuentas cuadran</h3><p>Neto, IVA 19% y total calculados siempre igual. Si no cobras IVA, sale solo el total.</p></div>
+      <div class="card c3"><div class="ic">✅</div><h3>Tú tienes la última palabra</h3><p>Chaz nunca inventa precios: si falta uno, te pregunta. Y nada sale sin tu ok.</p></div>
+      <div class="card c4"><div class="ic">🛒</div><h3>Precios de materiales</h3><p>¿No te acuerdas cuánto vale una pieza? Chaz la busca en tiendas chilenas y tú decides si usas ese precio.</p></div>
+      <div class="card c5"><div class="ic">🎨</div><h3>Con tu logo</h3><p>Mándale tu logo y tus PDF salen con tu marca y tus colores. Corregir una cotización no cuenta como nueva.</p></div>
+      <div class="card c6"><div class="ic">🔒</div><h3>Tus clientes son tuyos</h3><p>Chaz nunca le escribe a tus clientes. El PDF lo reenvías tú, cuando quieras.</p></div>
     </div>
-    <div class="paper" aria-label="Vista previa de una cotización">
-      <div class="hd"><div><b>Climatización Ejemplo SpA</b><br><span style="color:var(--mute)">RUT 76.123.456-0 · Ñuñoa</span></div><div style="text-align:right"><b>COTIZACIÓN</b><br>COT-2026-0001</div></div>
-      <table>
-        <tr><th>Descripción</th><th>Total</th></tr>
-        <tr><td>Instalación equipo split muro 12.000 BTU</td><td>$180.000</td></tr>
-        <tr><td>Cañería de cobre con aislación (3,5 ml)</td><td>$45.465</td></tr>
-        <tr><td>Soporte metálico para unidad condensadora</td><td>$25.000</td></tr>
-        <tr><td>Perforación de muro y canalización (2 hr)</td><td>$50.000</td></tr>
-      </table>
-      <table class="sum"><tr><td>Neto</td><td>$300.465</td></tr><tr><td>IVA 19%</td><td>$57.088</td></tr><tr><td>Total</td><td>$357.553</td></tr></table>
-      <div class="ft">Válida por 15 días · Incluye prueba de funcionamiento.</div>
-    </div>
+    <div class="trades" aria-label="Rubros"><span>Climatización</span><span>Gasfitería</span><span>Electricidad</span><span>Remodelación</span><span>Muebles</span><span>Detailing</span><span>Y más</span></div>
   </div>
 </section>
 
-<section class="soft">
+<section class="price-sec dots" id="precio">
   <div class="wrap">
-    <h2>Hecho para cómo trabajas tú</h2>
-    <div class="cards">
-      <div class="card"><div class="ic">⏱️</div><h3>Cotizas en el momento</h3><p>Sales de la visita y mandas el audio. El cliente tiene tu cotización antes de que llame a otro maestro.</p></div>
-      <div class="card"><div class="ic">🧮</div><h3>Las cuentas cuadran</h3><p>Neto, IVA 19% y total calculados siempre igual, sin errores de calculadora. Si no cobras IVA, sale solo el total.</p></div>
-      <div class="card"><div class="ic">✅</div><h3>Tú tienes la última palabra</h3><p>Chaz nunca inventa precios: si falta uno, te pregunta. Y nada sale sin tu ok.</p></div>
-      <div class="card"><div class="ic">🛒</div><h3>Precios de materiales</h3><p>¿No te acuerdas cuánto vale una pieza? Chaz te busca el precio en tiendas de materiales chilenas, con el link al producto, y tú decides si lo usas.</p></div>
-      <div class="card"><div class="ic">🔁</div><h3>Corregir es gratis</h3><p>"Agrégale el soporte" o "cámbiale el precio" y te llega la versión nueva. Las correcciones no cuentan como cotización nueva.</p></div>
-      <div class="card"><div class="ic">🔒</div><h3>Tus clientes son tuyos</h3><p>Chaz nunca le escribe a tus clientes. El PDF lo reenvías tú, cuando quieras.</p></div>
-    </div>
-    <div class="trades"><span>Climatización</span><span>Gasfitería</span><span>Electricidad</span><span>Remodelación</span><span>Muebles</span><span>Detailing</span><span>Y más</span></div>
-  </div>
-</section>
-
-<section id="precio">
-  <div class="wrap">
+    <h2 style="text-align:center">Un precio, sin letra chica</h2>
     <div class="price">
-      <h2 style="margin-bottom:.2em">Un precio, sin sorpresas</h2>
+      <span class="burst">¡5 gratis!</span>
       <p class="amt">$9.990 <small>al mes</small></p>
       <ul>
-        <li><b>Pruébalo gratis:</b> 5 cotizaciones o 14 días, lo que se cumpla primero. Sin tarjeta.</li>
-        <li><b>Pagas con un link de Mercado Pago:</b> débito, crédito o transferencia. Se activa al tiro.</li>
-        <li><b>Sin contrato:</b> si no te sirve, no pagas nada.</li>
-        <li><b>Precio de lanzamiento:</b> los primeros 20 clientes se quedan con $9.990 al mes para siempre.</li>
-        <li><b>Garantía:</b> si el primer mes pagado no te sirve, te devolvemos la plata. Avísanos dentro de esos 30 días.</li>
+        <li>Pruébalo gratis: 5 cotizaciones o 14 días, lo que se cumpla primero. Sin tarjeta.</li>
+        <li>Pagas con un link de Mercado Pago: débito, crédito o transferencia. Se activa al tiro.</li>
+        <li>Sin contrato ni cobro automático: si no te sirve, no pagas nada.</li>
+        <li>Precio de lanzamiento: los primeros 20 clientes se quedan con $9.990 al mes para siempre.</li>
+        <li>Garantía: si el primer mes pagado no te sirve, te devolvemos la plata dentro de esos 30 días.</li>
       </ul>
-      <a class="cta" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Empezar gratis en WhatsApp</a>
+      <a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Empezar gratis en WhatsApp</a>
     </div>
   </div>
 </section>
 
-<section class="soft faq">
-  <div class="wrap" style="max-width:760px">
-    <h2>Preguntas frecuentes</h2>
-    <details><summary>¿Tengo que instalar algo?</summary><p>No. Chaz funciona en tu WhatsApp, como cualquier contacto. Si prefieres, también puedes usarlo desde el navegador en <a href="https://chat.chaz.cl">chat.chaz.cl</a>.</p></details>
+<section>
+  <div class="wrap faq">
+    <span class="kicker">Preguntas</span>
+    <h2>Lo que nos preguntan</h2>
+    <details><summary>¿Tengo que instalar algo?</summary><p>No. Chaz funciona en tu WhatsApp, como cualquier contacto. Si prefieres, también puedes usarlo desde el navegador en <a class="link" href="https://chat.chaz.cl">chat.chaz.cl</a>.</p></details>
     <details><summary>¿Y si Chaz entiende mal un precio?</summary><p>Antes de cada PDF te muestra un resumen con todo lo que entendió. Si algo está mal, se lo dices con tus palabras ("el soporte son 30 lucas") y lo corrige. El PDF sale solo cuando respondes <b>ok</b>.</p></details>
     <details><summary>¿Chaz le escribe a mis clientes?</summary><p>Nunca. Chaz solo te responde a ti. Tú reenvías el PDF a quien quieras.</p></details>
     <details><summary>No cobro IVA, ¿me sirve?</summary><p>Sí. Al registrarte te pregunta si cobras IVA. Si no, la cotización muestra solo el total, sin palabras de impuestos.</p></details>
     <details><summary>¿Puedo poner mi logo?</summary><p>Sí. Escríbele <b>mi logo</b> a Chaz y mándale la imagen. Te muestra cómo queda antes de guardarlo, y tus PDF salen con tus colores.</p></details>
-    <details><summary>¿Cómo pago y cómo cancelo?</summary><p>Cuando terminan tus cotizaciones gratis, Chaz te manda un link de Mercado Pago para pagar el mes con débito, crédito o transferencia. No hay contrato ni cobro automático: si no pagas el mes siguiente, simplemente se pausa. Tus datos y cotizaciones quedan guardados.</p></details>
-    <details><summary>¿Qué pasa con mis datos?</summary><p>Los usamos solo para hacer tus cotizaciones. No los vendemos ni los usamos para publicidad. Los detalles están en la <a href="privacidad.html">política de privacidad</a>.</p></details>
+    <details><summary>¿Cómo pago y cómo cancelo?</summary><p>Cuando terminan tus cotizaciones gratis, Chaz te manda un link de Mercado Pago para pagar el mes con débito, crédito o transferencia. No hay cobro automático: si no pagas el mes siguiente, simplemente se pausa. Tus datos y cotizaciones quedan guardados.</p></details>
+    <details><summary>¿Qué pasa con mis datos?</summary><p>Los usamos solo para hacer tus cotizaciones. No los vendemos ni los usamos para publicidad. Los detalles están en la <a class="link" href="privacidad.html">política de privacidad</a>.</p></details>
   </div>
 </section>
 
-<section class="final">
+<section class="final dots">
   <div class="wrap">
+    <svg class="mascot2" viewBox="0 0 120 124" aria-hidden="true"><path d="M20 42h80a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14H48l-20 14 4-14H20A14 14 0 0 1 6 90V56a14 14 0 0 1 14-14z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M30 42a30 26 0 0 1 60 0z" fill="#FFD23F" stroke="#111" stroke-width="5" stroke-linejoin="round"/><rect x="20" y="38" width="80" height="9" rx="4.5" fill="#FFD23F" stroke="#111" stroke-width="5"/><path d="M60 18v20" stroke="#111" stroke-width="4" stroke-linecap="round"/><ellipse class="eye" cx="46" cy="69" rx="7" ry="9" fill="#111"/><ellipse class="eye" cx="74" cy="69" rx="7" ry="9" fill="#111"/><circle cx="48.5" cy="65" r="2.4" fill="#fff"/><circle cx="76.5" cy="65" r="2.4" fill="#fff"/><circle cx="34" cy="82" r="5" fill="#FF8FA3"/><circle cx="86" cy="82" r="5" fill="#FF8FA3"/><path d="M50 85q10 8 20 0" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>
     <h2>Tu próxima cotización, en un audio</h2>
-    <p class="lead" style="max-width:560px;margin:0 auto 1.3em">Pruébalo con un trabajo real. Las primeras 5 son gratis.</p>
-    <a class="cta" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a>
+    <p class="sub">Pruébalo con un trabajo real. Las primeras 5 son gratis.</p>
+    <a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">Chaz es un servicio de Juan Agustin Melo San Carlos · Pudahuel, Chile · +56 9 4511 7127 · juan1harry@gmail.com<br><a href="privacidad.html">Política de privacidad</a></div></footer>
+<footer><div class="wrap">Chaz es un servicio de Juan Agustin Melo San Carlos · Pudahuel, Chile · +56 9 4511 7127 · juan1harry@gmail.com · <a href="privacidad.html">Política de privacidad</a></div></footer>
 
-<div class="sticky"><a class="cta" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a></div>
+<div class="sticky"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%F0%9F%91%8B%20%28web%29">Probar gratis en WhatsApp</a></div>
 </body></html>
