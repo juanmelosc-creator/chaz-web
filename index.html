@@ -174,6 +174,9 @@ footer{padding:30px 0;font-size:.95rem;color:var(--mut)}
 <footer><div class="wrap">Chaz es un servicio de Juan Agustin Melo San Carlos · Pudahuel, Chile · +56 9 4511 7127 · juan@chaz.cl · <a href="privacidad.html">Política de privacidad</a></div></footer>
 <div class="sticky off"><a class="btn" href="https://wa.me/56945117127?text=Hola%20Chaz%20%28web%29">Probar gratis en WhatsApp</a></div>
 <script>
+// chaz.cl/?de=pdf1: the WhatsApp links say where the visit came from. An invite code (i + 6 hex) is not accepted here.
+(function(){var m=/[?&]de=([a-z0-9]{2,12})(?:&|$)/i.exec(location.search),c=m&&m[1].toLowerCase();if(!c||/^i[0-9a-f]{6}$/.test(c))return;
+document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){a.href=a.href.replace('%28web%29','%28'+c+'%29')})})();
 (function(){var $=function(s){return document.querySelector(s)},io='IntersectionObserver' in window;if(!io)return;
 var st=$('.sticky'),vis=new Set(),bo=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.isIntersecting?'add':'delete'](e.target)});st.classList.toggle('off',vis.size>0)});
 document.querySelectorAll('.hero .btn,.price .btn,.end .btn').forEach(function(b){bo.observe(b)});
